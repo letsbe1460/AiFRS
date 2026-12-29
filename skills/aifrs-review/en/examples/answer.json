@@ -1,0 +1,30 @@
+{
+  "lang": "en",
+ "만든이": "AiFRS, 김지호(Jiho Kim), © 2026",
+ "문서": { "이름": "Cloud Inventory Management Program Subscription Agreement (practice document)" },
+ "검토일": "2026-12-23",
+ "기준서번호": "1038",
+ "거래구조": { "자료성격": "거래형", "상대방": "Dara Soft Co., Ltd.", "당사위치": "Party A, the side paying the fee", "당사역할": "구매자", "대금방향": "당사 지급", "계약상태": "체결", "핵심회계논점": "Whether the subscription fee is an intangible asset or an expense", "경제적실질": "A purchase of a service: access to and use of a program for one year", "근거인용": ["Party B shall issue a tax invoice to Party A on the same date"] },
+ "계산재료": [ { "이름": "subscription", "종류": "월할", "금액": 12000000, "시작일": "2026-10-01", "종료일": "2027-09-30", "결산일": "2026-12-31" } ],
+ "판단과정": [
+  { "단계": "식별가능성", "문단": "12", "결과": "충족", "조항": "Article 1", "근거문장": "Party B shall allow Party A to use an inventory management program accessed over the internet, and Party A shall pay consideration for it.", "까닭": "The contract gives rise to a right to access and use the program, so it can be identified separately." },
+  { "단계": "통제", "문단": "13", "결과": "미충족", "조항": "Article 4", "근거문장": "All rights to the program and its source code belong to Party B, and Party A shall not be able to access the program once the term of use ends.", "까닭": "Our company has no right to take the program away or to stop others from using it." },
+  { "단계": "자산이 아닐 때의 처리", "문단": "69, 70", "결과": "충족", "조항": "Article 3", "근거문장": "Party A shall pay a fee of KRW 12,000,000 (excluding value-added tax) in a lump sum on October 1, 2026, and", "까닭": "The fee is expensed while the service is received, and the portion not yet received is held as a prepayment." }
+ ],
+ "최종처리": { "처리": "The subscription fee is recognized as service fee expense, spread over the subscription period. For 2026, {{subscription.당기금액}} is recognized as an expense, and the remaining {{subscription.남은금액}} is held as prepaid expenses.", "근거문단": "69, 70", "까닭": "What our company obtained is a service of accessing and using the program for one year, and it does not control the program itself.", "전제": "", "바뀌는경우": "If we separately received the right to download the program to our own server and keep using it after the subscription period, reassess whether it is an intangible asset.", "쟁점": "Whether the one-year fee paid in advance is recognized as an intangible asset", "고른견해": "Expense it over the subscription period", "다른견해": "Recognize the right of use as an intangible asset", "버린까닭": "Under Article 4, all rights remain with Party B and access ends when the period ends, so the control requirement in paragraph 13 is not met." },
+ "items": [
+  { "기준서번호": "1038", "조문번호": "69, 70", "체크항목": "Expense treatment of the subscription fee", "검토포인트": "Only the three months from October to December are a 2026 expense. KRW 12,000,000 × 3 ÷ 12 = KRW 3,000,000. The rest is moved to 2027 expense.", "분개예시": "(Dr) Prepaid expenses 12,000,000 (Dr) VAT input tax 1,200,000 / (Cr) Ordinary deposits 13,200,000\n(Dr) Service fees 3,000,000 / (Cr) Prepaid expenses 3,000,000", "표시방법": "Prepaid expenses will be fully expensed within one year, so they are a current asset." }
+ ],
+ "빠진논점": [ { "기준서": "1109", "문단": "5.1.1", "문단제목": "Initial measurement", "논점": "Interest-free deposit placed", "조항": "Article 5", "근거문장": "Party B shall return it without interest on the day the term of use ends", "처리": "Because it is money to be returned, it is recognized as a financial asset. It is initially recorded at the amount discounted at the market interest rate, and the difference from KRW 5,000,000 is moved over the subscription period to the subscription fee and interest income. If the difference is small, not discounting does not change the financial statements." } ],
+ "생기면": [ { "일": "If the contract is terminated during the subscription period", "조항": "Article 6", "근거문장": "Party B shall refund to Party A the fee for the remaining period less 10%", "기준서": "1038", "처리": "Remove the remaining prepaid expenses and recognize the amount to be refunded as other receivables. The 10% that is not refunded is an expense at the time of termination." } ],
+ "그림": {
+  "상대": ["Dara Soft", "The side receiving the fee"], "우리": ["Our company", "The side paying the fee"],
+  "흐름": [
+   { "방향": "받음", "종류": "용역", "무엇": "Inventory management program", "덧": "Access and use for one year",
+     "판단": [ { "물음": "Is it only a right to use?", "답": "예", "예": ["Expense while in use", "2026: {{subscription.당기금액}}"], "아니오": ["Intangible asset", "Only if we control it"], "제목": "The program is not our asset", "근거": [1, 2] } ] },
+   { "방향": "보냄", "종류": "돈", "무엇": "Subscription fee KRW 12 million", "덧": "VAT not included, paid in one lump sum",
+     "판단": [ { "물음": "Was it paid in advance?", "답": "예", "예": ["Prepaid expenses", "Remaining {{subscription.남은금액}}"], "아니오": ["Expense at once", "If paid after service"], "제목": "The portion not yet received is a prepaid expense", "근거": [3] } ] }
+  ]
+ },
+ "확인할사실": ["The market interest rate to use when discounting the deposit"]
+}

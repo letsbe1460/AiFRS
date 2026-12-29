@@ -1,0 +1,24 @@
+Cloud Inventory Management Program Subscription Agreement
+
+(This is a fictitious document made up for practice. The company names and amounts have no relation to real ones.)
+
+Gana Distribution Co., Ltd. (hereinafter "Party A") and Dara Soft Co., Ltd. (hereinafter "Party B") enter into this agreement as follows.
+
+Article 1 (Purpose) Party B shall allow Party A to use an inventory management program accessed over the internet, and Party A shall pay consideration for it.
+
+Article 2 (Term of Use) The term of use shall run from October 1, 2026 to September 30, 2027.
+
+Article 3 (Fee) Party A shall pay a fee of KRW 12,000,000 (excluding value-added tax) in a lump sum on October 1, 2026, and Party B shall issue a tax invoice to Party A on the same date.
+
+Article 4 (Ownership of Rights) All rights to the program and its source code belong to Party B, and Party A shall not be able to access the program once the term of use ends.
+
+Article 5 (Deposit) Party A shall place a usage deposit of KRW 5,000,000 with Party B on the contract date, and Party B shall return it without interest on the day the term of use ends.
+
+Article 6 (Early Termination) If Party A terminates this agreement during the term of use, Party B shall refund to Party A the fee for the remaining period less 10%.
+
+September 20, 2026
+
+Party A: Gana Distribution Co., Ltd. (seal)
+Party B: Dara Soft Co., Ltd. (seal)
+
+(Fictitious practice document. Created by: AiFRS, Jiho Kim (김지호), © 2026)

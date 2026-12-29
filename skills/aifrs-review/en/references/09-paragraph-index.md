@@ -1,0 +1,2416 @@
+# Paragraph numbers and titles
+
+Made by: AiFRS, Jiho Kim, © 2026
+
+Generated from the app. No standard text, only paragraph numbers and short titles. Do not read the whole file; find `## number`.
+
+## 1001 Presentation of Financial Statements
+- Objective: 1
+- Application: 한2.1
+- Scope: 2 | 3 | 4 | 5 | 6
+- Definitions: 7 | 8 | 8A
+- Purpose of financial statements: 9
+- Complete set of financial statements: 10 | 10A | 11 | 13 | 14
+- Titles of financial statements (Korea-specific): 한10.1
+- Fair presentation and compliance with K-IFRS: 15 | 16
+- Fair presentation and compliance with IFRS Accounting Standards: 한16.1 | 17 | 18
+- Departure from requirements (extremely rare circumstances): 19 | 20 | 21 | 22 | 23 | 24
+- Going concern: 25 | 26
+- Accrual basis of accounting: 27 | 28
+- Materiality and aggregation: 29 | 30 | 30A | 31
+- Offsetting: 32 | 33 | 34 | 35
+- Frequency of reporting: 36 | 37
+- Comparative information: 38 | 38C | 38B | 38A | 38D
+- Third statement of financial position on policy change, retrospective restatement or reclassification: 40C | 40B | 40A | 40D
+- Reclassification of comparative amounts: 41 | 42 | 43 | 44
+- Consistency of presentation: 45 | 46
+- Overview: 47 | 48
+- Identification of financial statements: 49 | 50 | 51 | 52 | 53
+- Information presented in the statement of financial position: 54 | 55 | 55A | 56 | 57 | 58 | 59
+- Current and non-current distinction: 60 | 61 | 62 | 63 | 64 | 65
+- Current assets: 66 | 67 | 68
+- Current liabilities: 69 | 70 | 71
+- Right to defer settlement and covenants: 72 | 72B | 72A | 73 | 74 | 75 | 75A | 76 | 76A | 76B
+- Right to defer settlement of a liability for at least twelve months (paragraph 69(4)): 76ZA
+- Information presented in the statement of financial position or in the notes: 77 | 78 | 79 | 80 | 80A
+- Deleted paragraphs: 81
+- Structure of statement of comprehensive income and line items: 81B | 81A | 82 | 82A
+- Additional items; prohibition of extraordinary items: 85 | 85B | 85A | 86 | 87
+- Profit or loss for the period: 88 | 89
+- Other comprehensive income and reclassification adjustments: 90 | 91 | 92 | 93 | 94 | 95 | 96
+- Separate disclosure of material items of income and expense: 97 | 98
+- Classification of expenses by nature or function: 99 | 100 | 101 | 102 | 103 | 104 | 105
+- Statement of changes in equity: 106 | 106A | 107 | 108 | 109 | 110
+- Statement of cash flows: 111
+- Structure of the notes: 112 | 113 | 114 | 115 | 116
+- Disclosure of material accounting policy information: 117 | 117D | 117C | 117B | 117A | 117E
+- Disclosure of judgements by management: 122 | 123 | 124
+- Sources of estimation uncertainty: 125 | 126 | 127 | 128 | 129 | 130 | 131 | 132 | 133
+- Capital management disclosures: 134 | 135 | 136
+- Puttable financial instruments classified as equity: 136A
+- Other disclosures: 137 | 138 | 한138.5
+- Statement of appropriation of retained earnings (Korea-specific): 한138.1
+- Presentation of operating profit (Korea-specific): 한138.2~한138.4
+- Virtual asset disclosures (Korea-specific): 한138.6
+- Effective date and transition: 139~한139.4 | 139A | 139F | 139H | 139I | 139J | 139K | 139L | 139N | 139O | 139P | 139Q | 139R | 139S | 139T | 139U | 139V | 139W | 한139.1 | 한139.2 | 한139.3 | 한139D.1 | 한139K.1
+
+## 1002 Inventories
+- Objective: 1
+- Scope: 2
+- Measurement exemptions (NRV and fair value less costs to sell): 3 | 4 | 5
+- Definitions: 6
+- Net realisable value versus fair value: 7
+- Scope of inventories: 8
+- Measurement of inventories (lower of cost and NRV): 9
+- Cost of inventories: 10
+- Costs of purchase: 11
+- Costs of conversion: 12
+- Allocation of fixed production overheads (normal capacity): 13
+- Joint products, main products and by-products: 14
+- Other costs and costs excluded from inventories (expensed): 15 | 16
+- Borrowing costs and financing element in deferred settlement: 17 | 18
+- Cost of agricultural produce harvested: 20
+- Cost measurement techniques (standard cost and retail methods): 21 | 22
+- Cost formulas : specific identification: 23 | 24
+- Cost formulas : FIFO and weighted average principles: 25 | 26
+- Definitions of FIFO and weighted average cost: 27
+- Reasons for writing inventories down to NRV: 28
+- Unit of assessment (item by item): 29
+- Estimating net realisable value: 30 | 31
+- Write-down of materials: 32
+- Reversal of write-down: 33
+- Recognition as an expense: 34 | 35
+- Disclosure: 36
+- Disclosure of inventory classifications and cost of sales: 37 | 38 | 39
+- Korean application and effective date: 한2.1 / 한40.1
+- Effective date: 40C | 40E | 40F | 40G
+
+## 1007 Statement of Cash Flows
+- Objective of statement of cash flows: 목적
+- Scope: 1, 3
+- Benefits of cash flow information: 4 | 5
+- Definitions: 6
+- Classification of cash equivalents: 7
+- Bank overdrafts and cash management: 8 | 9
+- Presentation of statement of cash flows: 10 | 11
+- Classifying cash flows of composite transactions: 12
+- Operating activities: 13 | 14 | 15
+- Investing activities: 16
+- Financing activities: 17
+- Reporting operating cash flows (direct and indirect methods): 18 | 19 | 20
+- Gross reporting of investing and financing cash flows: 21
+- Reporting cash flows on a net basis: 22 | 23 | 23A | 24
+- Foreign currency cash flows: 25 | 26 | 27 | 28
+- Interest and dividends: 31 | 32 | 33 | 34
+- Income taxes: 35 | 36
+- Investments in subsidiaries, associates and joint ventures: 37 | 38
+- Obtaining or losing control: 39 | 40 | 40A | 41
+- Net reporting of consideration for obtaining or losing control: 42
+- Changes in ownership interests without loss of control: 42B | 42A
+- Non-cash transactions: 43
+- Examples of non-cash transactions: 44
+- Supplier finance arrangements: 44G | 44F | 44E | 44D | 44C | 44B | 44A | 44H
+- Components of cash and cash equivalents: 45 | 46 | 47
+- Other disclosures: 48 | 49 | 50 | 51 | 52
+- Effective date and transition: 한53.1~한53.2 | 54 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65
+- Application: 한1.1
+
+## 1008 Accounting Policies, Changes in Accounting Estimates and Errors
+- Objective: 1 | 2
+- Scope: 3 | 4
+- Definitions: 5
+- Selection and application of accounting policies: 7 | 8 | 9
+- Developing policies when no specific K-IFRS applies: 10 | 11 | 12
+- Consistency of accounting policies: 13
+- Requirements for changing accounting policies: 14 | 15 | 16
+- Exception : change to revaluation policy: 17 | 18
+- Applying changes in accounting policies: 19 | 20 | 21
+- Retrospective application: 22
+- Limitations on retrospective application: 23 | 24
+- Prospective application when retrospective is impracticable: 25 | 26 | 27
+- Disclosure of changes on initial application of K-IFRS: 28
+- Disclosure of voluntary changes: 29
+- Disclosure of issued but not yet effective K-IFRS: 30 | 31
+- Development and examples of accounting estimates: 32
+- Measurement techniques and inputs: 32A | 32B
+- Nature of changes in accounting estimates: 34 | 34A | 35
+- Recognition of changes in accounting estimates: 36 | 37
+- Application of changes in accounting estimates: 38
+- Disclosure of changes in accounting estimates: 39 | 40
+- Occurrence and correction of errors: 41
+- Retrospective restatement of prior period errors: 42
+- Limitations on retrospective restatement: 43 | 44 | 45
+- Reporting error corrections and distinction from changes in estimates: 46 | 47 | 48
+- Disclosure of prior period errors: 49
+- Impracticability of retrospective application or restatement: 50 | 51 | 52 | 53
+- Effective date: 한54.1
+- Application: 한3.1
+- Accounting estimates: 33
+- Effective date and transition: 54C | 54E | 54F | 54G | 54H | 54I
+
+## 1010 Events after the Reporting Period
+- Objective: 1
+- Application: 한2.1
+- Scope: 2
+- Definitions (events after the reporting period): 3
+- Date of authorisation for issue: 4 | 5 | 6 | 7
+- Adjusting events after the reporting period: 8 | 9
+- Non-adjusting events after the reporting period: 10 | 11
+- Dividends: 12 | 13
+- Going concern: 14 | 15 | 16
+- Disclosure : date of authorisation for issue: 17 | 18
+- Disclosure : updating disclosures about conditions at the end of the reporting period: 19 | 20
+- Disclosure : non-adjusting events: 21 | 22
+- Effective date: 23A | 23B | 23C | 한23.1
+
+## 1012 Income Taxes
+- Scope: 한1.1
+- Scope and Pillar Two exception: 1 | 2 | 4 | 4A
+- Definitions (key definitions): 5
+- Definitions: 6
+- Tax base of assets and liabilities: 7 | 8
+- Tax base of unrecognised items and consolidation: 9 | 10 | 11
+- Recognition of current tax liabilities and assets: 12 | 13 | 14
+- Taxable temporary differences and deferred tax liabilities: 15 | 16
+- Causes of taxable temporary differences: 17 | 18
+- Temporary differences in business combinations and revalued assets: 19 | 20
+- Goodwill : initial recognition exception for deferred tax liability: 21 | 21A | 21B
+- Initial recognition exception for assets and liabilities; single transaction: 22 | 22A
+- Deferred tax on compound financial instruments: 23
+- Deductible temporary differences and deferred tax assets: 24 | 25 | 26
+- Assessing recoverability of deferred tax assets: 27 | 27A | 28 | 29 | 29A | 30 | 31
+- Goodwill and initial recognition : deferred tax assets: 32A | 33
+- Unused tax losses and unused tax credits: 34 | 35 | 36
+- Reassessment of unrecognised deferred tax assets: 37
+- Temporary differences on investments and interests in joint arrangements: 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45
+- Tax rates for measurement (current and deferred): 46 | 47 | 48 | 49
+- Measurement of deferred tax based on the manner of recovery or settlement: 51
+- Measurement assumptions : revalued non-depreciable assets and investment property: 51E | 51D | 51C | 51B | 51A
+- Measurement when tax rate differs for distributed profits: 52A
+- Measurement: 52B
+- Prohibition of discounting; review of deferred tax asset carrying amount: 53 | 54 | 55 | 56
+- Recognition principles for current and deferred tax; tax effects of dividends: 57 | 57A
+- Tax recognised in profit or loss: 58 | 59 | 60
+- Deleted paragraphs: 61
+- Tax recognised outside profit or loss (OCI and equity): 61A | 62 | 62A | 63 | 64 | 65 | 65A
+- Deferred tax arising from business combinations: 66 | 67
+- Acquired deferred tax benefits realised after the business combination: 68
+- Current and deferred tax of share-based payments: 68C | 68B | 68A
+- Offsetting of tax assets and liabilities: 71 | 72 | 73 | 74 | 75 | 76
+- Presentation of tax expense: 77 | 78
+- Disclosure of components of tax expense: 79 | 80
+- Other disclosures (reconciliation, unrecognised items, dividend effects): 81 | 82 | 82A
+- Explanatory disclosures and contingent items: 84 | 85 | 86 | 87 | 87C | 87B | 87A
+- Disclosure of income tax contingencies and changes in tax law after the reporting period: 88
+- Pillar Two disclosures (international tax reform): 88D | 88C | 88B | 88A
+- Effective date: 한92.1 | 한92.2 | 93 | 94 | 95 | 98 | 98A | 98B | 98C | 98E | 98F | 98G | 98H | 98I | 98J | 98K | 98L | 98M
+- SIC-21 Income Taxes : Recovery of Revalued Non-Depreciable Assets…: 99
+
+## 1016 Property, Plant and Equipment
+- Objective: 1
+- Korean application: 한2.1
+- Scope: 2 | 3 | 5
+- Definitions: 6
+- Recognition criteria: 7 | 8 | 9 | 10
+- Initial cost : safety and environmental assets: 11
+- Subsequent costs: 12 | 13 | 14
+- Measurement at recognition : cost: 15
+- Components of cost: 16 | 17 | 18
+- Costs excluded from cost: 19
+- Cessation of recognition of costs: 20
+- Items produced before intended use and incidental operations: 20A | 21
+- Self-constructed assets and bearer plants: 22 | 22A
+- Cash price equivalent: 23
+- Exchanges of assets: 24 | 25 | 26
+- Government grants: 28
+- Choice of measurement model: 29 | 29A | 29B
+- Cost model: 30
+- Revaluation model : frequency: 31 | 32 | 33 | 34
+- Revaluation method and revaluation of entire class: 35 | 36 | 37 | 38
+- Revaluation increases and decreases: 39 | 40
+- Transfer of revaluation surplus and income tax: 41 | 42
+- Component depreciation: 43 | 44 | 45 | 46 | 47
+- Recognition of depreciation: 48 | 49
+- Depreciable amount and residual value: 50 | 51 | 52 | 53 | 54
+- Commencement and cessation of depreciation: 55
+- Factors determining useful life: 56 | 57
+- Land and buildings: 58 | 59
+- Depreciation method: 60 | 61 | 62 | 62A
+- Impairment: 63
+- Compensation for impairment: 65 | 66
+- Derecognition : timing and partial replacement: 67 | 68 | 69 | 70
+- Sale of assets held for rental: 68A
+- Measuring gain or loss on derecognition: 71 | 72
+- Disclosure : basic information by class: 73 | 74 | 74A
+- Disclosure : additional, revaluation and encouraged information: 75 | 76 | 77 | 78 | 79
+- Disclosure: 한79.1
+- Transitional provisions: 80C | 80B | 80A | 80D
+- Effective date and supersession of standard: 81G | 81F | 81C
+- Effective date: 81H | 81I | 81J | 81K | 81L | 81M | 81N | 한81N.1 | 한81B.1 | 한81B.2
+- Deleted: 4 | 80 | 81 | 81E | 81D | 81B | 81A | 82
+
+## 1019 Employee Benefits
+- Objective: 1
+- Application: 한2.1
+- Scope: 2 | 3 | 6 | 7
+- Scope and classification of employee benefits: 4 | 5
+- Definitions: 8
+- Definition of short-term employee benefits: 9 | 10
+- Recognition and measurement of all short-term employee benefits: 11 | 12
+- Short-term compensated absences: 13 | 14 | 15 | 16 | 17 | 18
+- Profit-sharing and bonus plans: 19 | 20 | 21 | 22 | 23 | 24
+- Disclosure of short-term employee benefits: 25
+- Classification of post-employment benefit plans: 26 | 27
+- Risk bearing : defined contribution and defined benefit plans: 28 | 29 | 30
+- Post-employment benefits : distinction between defined contribution plans and defined benefit plans: 31
+- Multi-employer plans: 32 | 33 | 34 | 35 | 36
+- Multi-employer plans : contractual arrangements and group administration plans: 37 | 38 | 39
+- Defined benefit plans sharing risks between entities under common control: 40 | 41 | 42
+- State plans: 43 | 44 | 45
+- Insured benefits: 46 | 47 | 48 | 49
+- Defined contribution plans : recognition and measurement: 50 | 51 | 52
+- Defined contribution plans : disclosure: 53 | 54
+- Accounting for defined benefit plans : process: 55 | 56 | 57
+- Frequency of measurement and actuaries: 58 | 59 | 60
+- Accounting for constructive obligations: 61 | 62
+- Statement of financial position recognition and asset ceiling: 63 | 64 | 65
+- Present value of defined benefit obligation and actuarial valuation method: 66 | 67 | 68 | 69
+- Attributing benefit to periods of service: 70 | 71 | 72 | 73 | 74
+- Actuarial assumptions (unbiased and mutually compatible): 75 | 76 | 77 | 78 | 79 | 80
+- Actuarial assumptions : mortality: 81 | 82
+- Actuarial assumptions : discount rate: 83 | 84 | 85 | 86
+- Actuarial assumptions : salaries, benefits and future changes: 87 | 88 | 89 | 90 | 91
+- Employee and third-party contributions: 92 | 93 | 94
+- Actuarial assumptions : benefits linked to the level of state benefits: 95
+- Actuarial assumptions : medical costs: 96 | 97 | 98
+- Past service cost, settlement gains and losses, remeasurement and asset ceiling: 99 | 100 | 101 | 101A
+- Past service cost: 102 | 103 | 104 | 105 | 106 | 107 | 108
+- Gains and losses on settlement: 109 | 110 | 111 | 112
+- Fair value of plan assets: 113 | 114 | 115
+- Reimbursement rights: 116 | 117 | 118 | 119
+- Components of defined benefit cost: 120 | 121 | 122
+- Basis for measuring current service cost: 122A
+- Net interest on net defined benefit liability (asset): 123 | 123A | 124 | 125 | 126
+- Remeasurements of net defined benefit liability (asset): 127 | 128 | 129 | 130
+- Presentation : offsetting: 131 | 132
+- Current and non-current distinction and presentation of cost: 133 | 134
+- Disclosure objective; aggregation and disaggregation: 135 | 136 | 137 | 138
+- Characteristics and risks of defined benefit plans: 139
+- Explanation of amounts in the financial statements: 140 | 141 | 142 | 143 | 144
+- Amount, timing and uncertainty of future cash flows: 145 | 146 | 147
+- Multi-employer and common-control plans; disclosures under other standards: 148 | 149 | 150 | 151 | 152
+- Other long-term employee benefits: 153 | 154 | 155 | 156 | 157 | 158
+- Definition of termination benefits: 159 | 160 | 161 | 162 | 163 | 164
+- Recognition of termination benefits: 165 | 166 | 167 | 168
+- Measurement and disclosure of termination benefits: 169 | 170 | 171
+- Transition and effective date: 172 | 173 | 174 | 175 | 176 | 177 | 178 | 179
+- Appendix A. Application guidance : employee and third-party contributions: A
+- Application guidance: A1
+
+## 1020 Accounting for Government Grants and Disclosure of Government Assistance
+- Application: 한1.1
+- Scope: 1 | 2
+- Definitions; nature of government assistance: 3 | 4 | 5 | 6
+- Recognition criteria for government grants: 7 | 8
+- Manner of receipt irrelevant to accounting: 9
+- Forgivable loans and below-market government loans: 10 | 10A
+- Related contingent liabilities and contingent assets: 11
+- Recognition in profit or loss; capital and income approaches: 12 | 13
+- Rationale for approaches; importance of systematic allocation: 14 | 15 | 16
+- Determining the recognition period: 17 | 18 | 19
+- Immediate financial support and grants compensating past costs: 20 | 21 | 22
+- Non-monetary government grants: 23
+- Presentation of grants related to assets: 24 | 25 | 26 | 27 | 28
+- Presentation of grants related to income: 29 | 30 | 31
+- Repayment of government grants: 32 | 33
+- Government assistance: 34 | 35 | 36 | 37 | 38
+- Disclosure: 39
+- Effective date: 한43.1 | 45 | 46 | 48
+
+## 1021 The Effects of Changes in Foreign Exchange Rates
+- Objective and scope: 1 | 2
+- Application: 한3.1
+- Scope: 3 | 4
+- Scope exclusions (hedging, cash flows): 5 | 6 | 7
+- Definitions: 8
+- Assessing exchangeability: 8A | 8B
+- Determining functional currency: 9 | 10
+- Functional currency of foreign operation; hierarchy of factors: 11 | 12
+- No change of functional currency; hyperinflation: 13 | 14
+- Net investment in a foreign operation: 15 | 15A
+- Distinguishing monetary and non-monetary items: 16
+- Summary of translation approach: 17 | 18 | 19
+- Estimating spot rate when not exchangeable: 19A
+- Initial recognition of foreign currency transactions: 20 | 21 | 22
+- Subsequent translation at end of reporting period: 23 | 24
+- Carrying amounts determined by comparison; multiple exchange rates: 25 | 26
+- Foreign exchange differences under hedge accounting: 27
+- Recognition of exchange differences (principle): 28
+- Timing of exchange difference recognition; OCI items: 29 | 30 | 31
+- Exchange differences on monetary items in net investment: 32 | 33
+- Translation of books kept in non-functional currency: 34
+- Change in functional currency: 35 | 36 | 37
+- Translation to presentation currency: 38 | 39
+- Average rates; causes of foreign operation translation differences: 40 | 41
+- Translation of hyperinflationary currency to presentation currency: 42 | 43
+- Translation of foreign operations (consolidation procedures): 44 | 45 | 46
+- Translation of goodwill and fair value adjustments: 47
+- Disposal of a foreign operation (reclassification of cumulative exchange differences): 48
+- Partial disposal, non-controlling interests, impairment: 48D | 48C | 48B | 48A | 49
+- Income tax effects of exchange differences: 50
+- Disclosure (exchange differences, functional currency): 51 | 52 | 53 | 54
+- Disclosure (K-IFRS compliance, supplementary information): 55 | 56
+- Disclosure of supplementary information presented in a different currency: 57
+- Disclosure when not exchangeable: 57B | 57A
+- Effective date and transition (prospective, retrospective): 59
+- Accounting for other changes (applying IAS 8): 60
+- Transition for lack of exchangeability: 60G | 60F | 60D | 60B | 60M
+- Appendix A : Guidance on assessing exchangeability: A2~A10
+- Appendix A : Spot rate estimation techniques: A11~A17
+- Appendix A : Disclosure guidance when not exchangeable: A18~A20
+- Introduction: IE1
+- Exchangeability: IE2 | A1
+- Example 1 - Time frame: IE3 | IE4
+- Example 2 - Market or exchange mechanism: IE5 | IE6
+- Example 3 - Purpose of obtaining another currency: IE7 | IE8
+- Facts: IE9 | IE10 | IE14 | IE15
+- Estimating the spot exchange rate: IE11 | IE12 | IE13 | IE16 | IE17 | IE18
+- Effective date and transition: 60J | 60K | 60L | 한60A.1 | 한60A.2
+- Deleted: 58 | 58A | 60E | 60C | 60A
+
+## 1023 IAS 23 Borrowing Costs
+- Core principle: 1
+- Scope: 2 | 3 | 4
+- Definitions: 5
+- Components of borrowing costs: 6
+- Scope of qualifying assets: 7
+- Recognition: 8 | 9
+- Capitalisable borrowing costs : identifying directly attributable costs: 10 | 11
+- Capitalisable borrowing costs on specific borrowings: 12 | 13
+- General borrowings and capitalisation rate: 14
+- Group weighted average calculation: 15
+- Carrying amount exceeding recoverable amount: 16
+- Commencement of capitalisation: 17 | 18 | 19
+- Suspension of capitalisation: 20 | 21
+- Cessation of capitalisation: 22 | 23 | 24 | 25
+- Disclosure: 26
+- Transitional provisions: 27 | 28 | 28A
+- Application: 한2.1
+- Effective date: 29B | 29C | 29D | 한29A.1
+
+## 1024 IAS 24 Related Party Disclosures
+- Objective of the standard: 1
+- Entities to which the standard applies: 한2.1
+- Scope: 2
+- Financial statements in scope: 3
+- Elimination of intragroup transactions: 4
+- Related party relationships in general: 5
+- Effect of related parties on profit or loss and financial position: 6
+- Effect even without transactions: 7
+- Need for disclosure: 8
+- Definitions (related party, etc.): 9
+- Substance over form: 10
+- Parties that are not related parties: 11
+- Associates and joint ventures including subsidiaries: 12
+- Disclosure of parent-subsidiary relationships and names: 13
+- Appropriateness of control relationship disclosure: 14
+- Additional disclosures under K-IFRS 1027 and 1112: 15
+- Meaning of next most senior parent: 16
+- Key management personnel compensation disclosure: 17
+- Exclusion for compensation of management entity: 17A
+- Minimum related party transaction disclosures: 18
+- Disclosure of amounts incurred for key management personnel services: 18A
+- Disclosure by related party category: 19
+- Basis for category classification: 20
+- Examples of transactions to be disclosed: 21
+- Participation in defined benefit plan sharing risks: 22
+- Disclosure of arm's length terms: 23
+- Aggregation of similar items: 24
+- Exemption for government-related entities: 25
+- Alternative disclosures when exemption applied: 26
+- Factors for level of detail: 27
+- Supersession of standard: 29
+- Example 1 - Disclosure exemption: IE1 | IE2
+- Disclosure requirements when applying the exemption: IE3
+- Example 2 Associates and subsidiaries: IE4 | IE5 | IE6 | IE7 | IE8
+- Example 3 Key management personnel: IE9 | IE10 | IE11 | IE12 | IE13 | IE14 | IE15
+- Example 4 Individual as investor: IE16 | IE17 | IE18 | IE19
+- Example 5 : Close family members with investments: IE20 | IE21 | IE22 | IE23
+- Example 6 : Entities under joint control: IE24 | IE25 | IE26
+- Effective date: 28A | 28B | 28C | 한28A.1
+
+## 1026 IAS 26 Accounting and Reporting by Retirement Benefit Plans
+- Application: 한1.1
+- Scope: 1 | 2 | 3 | 4 | 5 | 6 | 7
+- Definitions: 8
+- Classification of plans and general matters: 9 | 10 | 11 | 12
+- Reporting of defined contribution plans: 13 | 14 | 15 | 16
+- Form of financial statements of defined benefit plans: 17 | 18 | 19
+- Objective of reporting for defined benefit plans: 20 | 21 | 22
+- Actuarial present value of promised retirement benefits: 23 | 24 | 25 | 26
+- Frequency of actuarial valuation: 27
+- Content of financial statements (presentation format): 28 | 29 | 30 | 31
+- All plans : valuation of plan assets: 32 | 33
+- Disclosure: 34 | 35 | 36
+- Effective date: 한37.1~38
+
+## 1027 IAS 27 Separate Financial Statements
+- Objective of the standard: 1
+- Scope: 한1.1 | 2
+- Whether preparation is required: 3
+- Definitions (consolidated and separate financial statements): 4
+- Terms defined in other standards: 5
+- Meaning of separate financial statements: 6
+- Statements that are not separate financial statements: 7
+- Sole financial statements when consolidation or equity method is exempt: 8
+- Sole separate financial statements of investment entity: 8A
+- General principles of preparation: 9
+- Choice of measurement basis for investments: 10
+- Consistent application of FVTPL election: 11
+- Consistent fair value measurement of subsidiaries by investment entity: 11A
+- Accounting for change in investment entity status: 11B
+- Recognition of dividend income: 12
+- Cost measurement in group reorganisation (new parent): 13
+- Same treatment for reorganisation of non-parent entity: 14
+- General disclosure principles: 15
+- Disclosures by parent exempt from consolidation: 16
+- Disclosures in investment entity's separate financial statements: 16A
+- Disclosures by other parents and investors: 17
+- Effective date and early application: 18
+- Transition on first applying investment entity amendments: 18G | 18F | 18E | 18D | 18C | 18B | 18A | 18I
+- Equity method in separate financial statements amendment (2014): 18J
+- Reference to K-IFRS 1039 if K-IFRS 1109 not applied: 19
+- Supersession of standard: 20
+- Effective date and transition: 18H
+
+## 1028 IAS 28 Investments in Associates and Joint Ventures
+- Objective: 1
+- Scope: 한2.1 | 2
+- Definitions: 3 | 4
+- Significant influence : 20% threshold: 5
+- Evidence of significant influence: 6
+- Potential voting rights: 7 | 8
+- Loss of significant influence: 9
+- Concept of the equity method: 10
+- Usefulness of the equity method: 11
+- Determining interest and present ownership: 12 | 13
+- Relationship with K-IFRS 1109: 14 | 14A
+- Classification as non-current asset: 15
+- Application principle of equity method: 16
+- Exemption from equity method : parent conditions: 17
+- Fair value election by venture capital organisations: 18 | 19
+- Classification as held for sale: 20 | 21
+- Discontinuing use of equity method: 22
+- Reclassification of OCI on discontinuation: 23
+- Change between associate and joint venture: 24
+- Changes in ownership interest: 25
+- Equity method procedures : consolidation-like, aggregating interests: 26 | 27
+- Elimination of intragroup gains and losses (upstream, downstream): 28 | 29
+- Contribution of non-monetary assets: 30 | 31
+- Accounting on acquisition (goodwill, bargain purchase gain): 32
+- Differences in reporting dates: 33 | 34
+- Consistency of accounting policies: 35 | 36 | 36A
+- Adjustment for cumulative preference shares: 37
+- Cessation and resumption of loss recognition: 38 | 39
+- Impairment loss recognition and objective evidence: 40 | 41B | 41A | 41C
+- Impairment testing and recoverable amount: 42 | 43
+- Separate financial statements: 44
+- Effective date, transition and reference to K-IFRS 1109: 45 | 45G | 45F | 45E | 45D | 45C | 45B | 45A | 46
+- Supersession of previous standard: 47
+- Effective date and transition: 45H | 45I | 45J | 45K
+- Deleted: 41
+
+## 1032 IAS 32 Financial Instruments: Presentation
+- Objective: 2 | 3
+- Application: 한4.1
+- Scope and exclusions: 4
+- Contracts to buy or sell non-financial items: 8 | 9 | 10
+- Definitions (key definitions): 11
+- Definition of terms (see paragraphs AG3-AG23): 12
+- Meaning of 'contract' and 'entity': 13 | 14
+- Classification principle on initial recognition: 15
+- Conditions for classification as an equity instrument: 16
+- Reclassification of puttable and liquidation-obligation instruments: 16F | 16E | 16D | 16C | 16A | 16B
+- Liability/equity distinction absent obligation to deliver cash: 17 | 18 | 19 | 20
+- Contracts settled in own equity instruments: 21 | 22 | 22A | 23 | 24
+- Contingent settlement provisions: 25
+- Settlement options: 26 | 27
+- Compound financial instruments: 28 | 29 | 30 | 31 | 32
+- Treasury shares: 33 | 33A | 34
+- Accounting for interest, dividends, gains and losses: 35 | 35A | 36
+- Transaction costs of equity transactions: 37 | 38 | 39
+- Presentation of interest and dividends; remeasurement gains and losses on liabilities: 40 | 41
+- Criteria for offsetting financial assets and liabilities: 42
+- Meaning of offsetting : right and intention: 43 | 44 | 45 | 46 | 47 | 48
+- Inappropriate offsetting; master netting arrangements: 49 | 50
+- [Appendix] Application guidance on financial asset and liability definitions: AG3~AG12
+- [Appendix] Application guidance on equity instruments: AG13~AG14
+- [Appendix] Additional guidance on equity classification of puttable and liquidation instruments: AG14A~AG14J
+- [Appendix] Application guidance on derivatives and contracts on non-financial items: AG15~AG23
+- [Appendix] Classification of preference shares: AG25~AG26
+- [Appendix] Own equity settlement, contingent settlement, consolidated accounting: AG27~AG29A
+- [Appendix] Application guidance on compound financial instruments: AG30~AG35
+- [Appendix] Treasury shares, interest, dividends, gains and losses, offsetting guidance: AG36~AG39
+- Example 7 : Entity without equity: IE32
+- Example 8 : Entity with equity for some items: IE33
+- Accounting for contracts based on own equity instruments: IE1
+- Example 1 : Forward to purchase shares: IE2
+- (1) Cash for cash ('net cash settlement'): IE3 | IE8 | IE13 | IE18 | IE23 | IE28
+- (2) Shares for shares ('net share settlement'): IE4 | IE9 | IE14 | IE19 | IE24 | IE29
+- (3) Cash for shares ('gross physical settlement'): IE5 | IE15 | IE20 | IE25 | IE30
+- (4) Settlement options: IE6 | IE11 | IE16 | IE21 | IE26 | IE31
+- Example 2 : Forward to sell shares: IE7
+- (3) Shares for cash ('gross physical settlement'): IE10
+- Example 3 : Purchased call option on shares: IE12
+- Example 4 : Written call option on shares: IE17
+- Example 5 : Purchased put option on shares: IE22
+- Example 6 : Written put option on shares: IE27
+- Example 9 : Separation of a compound financial instrument on initial recognition: IE34 | IE35 | IE36
+- Example 10 : Separation of a compound financial instrument with multiple embedded derivative features: IE37 | IE38
+- Example 11 : Repurchase of a convertible instrument: IE39 | IE40 | IE41 | IE42 | IE43 | IE44 | IE45 | IE46
+- Example 12 : Amendment of conversion terms to induce early conversion of a convertible instrument: IE47 | IE48 | IE49 | IE50
+- Effective date and transition: 96B | 96C | 97B | 97G | 97I | 97J | 97K | 97L | 97M | 97N | 97O | 97Q | 97R | 97S | 97T | 한97A.1 | 한97E.1 | 한97A.2
+- Application guidance: AG1 | AG2
+
+## 1033 IAS 33 Earnings per Share
+- Objective: 1
+- Application: 한2.1
+- Scope: 2 | 3 | 4 | 4A
+- Definitions: 5
+- Meaning of ordinary shares and potential ordinary shares: 6 | 7 | 8
+- Basic EPS formula: 9 | 10 | 11
+- Adjustments to basic EPS numerator (earnings): 12 | 13
+- After-tax preference dividends to deduct: 14
+- Increasing-rate preference shares, repurchase and early conversion of preference shares: 15 | 16 | 17 | 18
+- Weighted average ordinary shares and start date: 19 | 20 | 21
+- Start date : business combinations, mandatory conversion, contingently issuable shares: 22 | 23 | 24
+- Share changes without change in resources (bonus issue, split, reverse split): 26 | 27 | 28 | 29
+- Overview of diluted EPS: 30 | 31 | 32
+- Adjustments to diluted EPS numerator (earnings): 33 | 34 | 35
+- Diluted EPS denominator (ordinary shares): 36 | 37 | 38
+- Conversion rate; potential ordinary shares of subsidiaries, etc.: 39 | 40
+- Determining dilution and order of consideration: 41 | 42 | 43 | 44
+- Options and warrants (treasury share method): 45 | 46
+- In-the-money condition; share-based payments; unvested share options: 47 | 47A | 48
+- Convertible instruments: 49 | 50 | 51
+- Contingently issuable ordinary shares: 52 | 53 | 54 | 55 | 56 | 57
+- Contracts settleable in ordinary shares or cash: 58 | 59 | 60 | 61
+- Purchased options: 62
+- Written put options: 63
+- Retrospective adjustment: 64 | 65
+- Presentation: 66 | 67 | 67A | 68 | 68A | 69
+- Disclosure: 70 | 71 | 72 | 73 | 73A
+- Appendix A : Profit or loss attributable to parent: A1
+- Appendix A : Rights issue (bonus element): A2
+- Appendix A : Average market price of ordinary shares: A4~A5
+- Appendix A : Guidance on options, warrants, etc.: A6~A9
+- Appendix A : Example of written put options: A10
+- Appendix A : Instruments of subsidiaries, joint ventures and associates: A11~A12
+- Appendix A : Participating instruments and two-class ordinary shares: A13~A14
+- Appendix A : Partly paid shares: A15~A16
+- Effective date: 74B | 74C | 74D | 74E | 한74A.1
+- Benchmark profit: A3
+
+## 1034 IAS 34 Interim Financial Reporting
+- Scope: 한1.1
+- Scope and recommendations: 1
+- Individual assessment of K-IFRS compliance: 2 | 3
+- Definitions: 4
+- Components of complete financial statements: 5
+- Content of an interim financial report: 한5.1 | 7
+- Concept of minimum content of interim financial report: 6
+- Minimum components: 8
+- Minimum components of an interim financial report: 8A
+- Form and content of interim financial statements: 9 | 10 | 11A | 12
+- Presentation of earnings per share: 11
+- Preparation on consolidated basis: 14
+- Significant events and transactions: 15 | 15C
+- Omission of insignificant updates: 15A
+- List of significant events and transactions disclosures: 15B
+- Other disclosures: 16A
+- Statement of compliance with K-IFRS: 19
+- Disclosure of compliance with IFRS Accounting Standards: 한19.1
+- Periods for which presented: 20
+- Highly seasonal businesses; examples of reporting periods: 21 | 22
+- Materiality criteria: 23
+- Materiality: 24
+- Materiality and recognition and disclosure decisions: 25
+- Annual financial statement disclosures (changes in estimates): 26 | 27
+- Same accounting policies as annual: 28
+- Interim period as part of financial year: 29
+- Examples of applying recognition and measurement principles: 30
+- Basis of recognition (Conceptual Framework): 31 | 32 | 33
+- Measurement on year-to-date basis: 34 | 35 | 36
+- Seasonal, cyclical or occasional revenue: 37 | 38
+- Costs incurred unevenly during the year: 39
+- Application of recognition and measurement principles: 40
+- Use of estimates: 41 | 42
+- Restatement (change in accounting policy): 43
+- Objective of single accounting policy application: 44 | 45
+- Effective date: 한47.1~한47.2 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 한54.1 | 55 | 56 | 57 | 58 | 59 | 60
+- Employer contributions and insurance premium contributions related to benefits: B1
+- Planned major periodic maintenance or overhauls: B2
+- Provisions: B3 | B4
+- Year-end bonuses: B5 | B6
+- Variable lease payments: B7
+- Intangible assets: B8
+- Pensions: B9
+- Holidays, vacations and other short-term paid absences: B10
+- Other planned but irregularly occurring costs: B11
+- Measurement of income tax expense for interim periods: B12 | B13 | B14 | B15 | B16
+- Difference between the reporting period and the tax year: B17 | B18
+- Tax credits: B19
+- Carryback and carryforward of unused tax losses and unused tax credits: B20 | B21 | B22
+- Changes in contractual or expected purchase price: B23
+- Depreciation and amortisation: B24
+- Inventories: B25
+- Net realisable value of inventories: B26
+- Untitled: B27
+- Manufacturing cost variances in interim periods: B28
+- Foreign exchange gains and losses: B29 | B30 | B31
+- Interim financial reporting in hyperinflationary economies: B32 | B33 | B34
+- Impairment of assets: B35 | B36
+
+## 1036 IAS 36 Impairment of Assets
+- Objective: 1
+- Application: 한2.1
+- Scope: 2 | 3
+- Scope : subsidiaries, associates, joint ventures, revalued assets: 4 | 5
+- Definitions: 6
+- Identifying an asset that may be impaired: 7
+- Impairment indicator review and recoverable amount estimation: 8 | 9
+- Mandatory annual impairment test irrespective of indicators: 10 | 11
+- Impairment indicators (external and internal sources): 12 | 13 | 14
+- Materiality, re-estimation exemption, review of useful life: 15 | 16 | 17
+- Definition of recoverable amount and application of measurement requirements: 18
+- Measuring recoverable amount : both amounts not always needed: 19 | 20 | 21
+- Recoverable amount of individual asset vs cash-generating unit: 22
+- Measurement of recoverable amount: 23
+- Measuring recoverable amount of intangible assets with indefinite useful lives: 24
+- Fair value less costs of disposal: 28 | 29
+- Elements and steps of value in use calculation: 30 | 31 | 32
+- Basis for future cash flow estimates: 33 | 34 | 35 | 36 | 37 | 38
+- Composition and exclusions of future cash flow estimates: 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50
+- Composition of estimates of future cash flows: 51 | 52 | 53 | 53A
+- Foreign currency future cash flows: 54
+- Discount rate: 55 | 56 | 57
+- Recognition and measurement of an impairment loss: 58 | IE29 | IE30 | IE31 | IE32
+- Recognition of impairment loss for individual asset: 59 | 60 | 61 | 62
+- Depreciation after impairment; deferred tax adjustment: 63 | 64
+- Cash-generating units and goodwill: 65
+- Identifying cash-generating unit of an asset: 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73
+- Recoverable amount and carrying amount of cash-generating unit: 74 | 75 | 76 | 77 | 78 | 79
+- Allocation of goodwill to cash-generating units: 80 | 81 | 82 | 83 | 84
+- Allocating goodwill to cash-generating units: 85
+- Reallocation of goodwill on disposal or reorganisation: 86 | 87
+- Impairment testing of related cash-generating units to which goodwill has not been allocated: 88
+- Impairment testing of cash-generating unit containing goodwill: 89 | 90 | 96 | 97 | 98 | 99
+- Corporate assets: 100 | 101 | 102 | 103
+- Allocation of cash-generating unit impairment loss: 104 | 105 | 106 | 107 | 108
+- Reversal of an impairment loss: 109 | IE40 | IE41 | IE42 | IE43
+- Reversal of impairment : indicator review and general principles: 110 | 111 | 112 | 113 | 114 | 115 | 116
+- Reversal of impairment loss for individual asset: 117 | 118 | 119 | 120 | 121
+- Reversal of impairment loss for cash-generating unit: 122 | 123
+- Prohibition on reversing goodwill impairment: 124 | 125
+- Disclosure by asset class and segment: 126 | 127 | 128 | 129
+- Disclosure of individually material impairment losses and reversals: 130 | 131 | 132 | 133
+- Disclosure - Estimates Used for Cash-Generating Units Containing Goodwill or Intangible Assets with Indefinite Useful Lives: 134 | 135 | 136 | 137
+- Appendix A - Value in Use Using Present Value Techniques: A1~A21
+- Background: IE1 | IE5 | IE11 | IE17 | IE20 | IE38 | IE39 | IE44 | IE45 | IE46 | IE47 | IE48 | IE54 | IE55 | IE56 | IE57 | IE62 | IE63 | IE64 | IE68A | IE68B | IE68F | IE68G | IE70 | IE71 | IE72 | IE80 | IE81 | IE82 | IE83 | IE84 | IE85 | IE86 | IE87 | IE88 | IE89
+- Analysis: IE2 | IE3 | IE4 | IE18 | IE19 | IE21 | IE22
+- Case 1: IE6 | IE7 | IE8 | IE12 | IE13 | IE14
+- Case 2: IE9 | IE10 | IE15 | IE16
+- Background and calculation of value in use: IE23 | IE24 | IE25 | IE26 | IE27 | IE28
+- Illustrative examples and implementation guidance: IE23A
+- A. Deferred tax effects related to the recognition of an impairment loss: IE33 | IE34 | IE35
+- B. Recognition of an impairment loss that gives rise to a deferred tax asset: IE36 | IE37
+- End of 20X0: IE49 | IE58
+- End of 20X1: IE50
+- End of 20X2: IE51 | IE52
+- End of 20X3: IE53
+- 20X1-20X3: IE59
+- End of 20X4: IE60 | IE61
+- Impairment testing of a subsidiary (cash-generating unit): IE65
+- Allocation of an impairment loss: IE66 | IE67 | IE68 | IE68D | IE68E | IE68I | IE68J | C5 | C6 | C7 | C8 | C9
+- Impairment testing of a subsidiary: IE68C | IE68H
+- Allocation of corporate assets (example): IE69
+- Identification of corporate assets: IE73 | IE74
+- Allocation of corporate assets: IE75
+- Determination of recoverable amount and calculation of impairment loss: IE76 | IE77 | IE78 | IE79
+- Transition and effective date: 140B | 140E | 140H | 140I | 140J | 140L | 140M | 140N | 한140A.1 | 한140A.2
+- Impairment testing of cash-generating units with goodwill and non-controlling interests: C1
+- Allocation of goodwill: C2
+- Impairment testing: C3 | C4
+
+## 1037 IAS 37 Provisions, Contingent Liabilities and Contingent Assets
+- Application: 한1.1
+- Scope: 1 | 2 | 3 | 5
+- Scope and Limits of Provisions: 7 | 8 | 9
+- Definitions: 10
+- Provisions vs Other Liabilities and Contingent Liabilities: 11 | 12 | 13
+- Recognition Criteria for Provisions: 14
+- Determining a Present Obligation: 15 | 16
+- Past Event (Obligating Event): 17 | 18 | 19 | 20 | 21 | 22
+- Probable Outflow of Resources: 23 | 24
+- Reliable Estimate: 25 | 26
+- Contingent Liabilities: 27 | 28 | 29 | 30
+- Contingent Assets: 31 | 32 | 33 | 34 | 35
+- Best Estimate: 36 | 37 | 38 | 39 | 40 | 41
+- Risks and Uncertainties: 42 | 43 | 44
+- Present Value: 45 | 46 | 47
+- Future Events and Expected Asset Disposals: 48 | 49 | 50 | 51 | 52
+- Reimbursements: 53 | 54 | 55 | 56 | 57 | 58
+- Changes in and Use of Provisions: 59 | 60 | 61 | 62
+- Future Operating Losses: 63 | 64 | 65
+- Onerous Contracts: 66 | 67 | 68 | 68A | 69
+- Restructuring: 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 82 | 83
+- Disclosure of Provisions and Contingent Liabilities: 84 | 85 | 86 | 87 | 88
+- Contingent Asset Disclosure and Exemption from Disclosure: 89 | 90 | 91 | 92
+- Segment Disclosure of Onerous Contract Provisions (Korean Specific): 한92.1
+- Transition and Effective Date: 94A | 99 | 100 | 101 | 102 | 103 | 104 | 105
+- Summary Table - Provisions, Contingent Liabilities, Contingent Assets, Reimbursements: 부록A
+- Effective date: 한96.1 | 한99.1
+- Deleted: 4 | 93 | 94 | 95 | 96 | 97 | 98
+
+## 1038 Intangible Assets
+- Objective: 1
+- Application: 한2.1
+- Scope and Exclusions: 2 | 3
+- Classification of Assets with Tangible and Intangible Elements: 4
+- Scope: 5 | 6 | 7
+- Definitions: 8
+- Intangible assets: 9 | 10
+- Identifiability: 11 | 12
+- Control: 13 | 14 | 15 | 16
+- Future economic benefits: 17
+- Recognition criteria: 18 | 19 | 20 | 21
+- Recognition and measurement: 22 | 23
+- Initial Measurement - Cost: 24
+- Separate Acquisition: 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32
+- Acquisition in a Business Combination: 33 | 34 | 35 | 36 | 37
+- Subsequent expenditure on acquired in-process research and development projects: 42 | 43
+- Acquisition by Government Grant: 44
+- Exchanges of Assets: 45 | 46 | 47
+- Internally Generated Goodwill: 48 | 49 | 50
+- Internally Generated Intangibles - Research and Development Phases: 51 | 52 | 53
+- Research Phase: 54 | 55 | 56
+- Development Phase - Six Recognition Criteria: 57 | 58 | 59
+- Development phase: 60 | 61 | 62
+- Prohibition on Recognizing Internally Generated Brands etc.: 63 | 64
+- Cost of Internally Generated Intangible Assets: 65 | 66 | 67
+- Recognition of Expense / No Reinstatement of Past Expenses: 68 | 69 | 69A | 70 | 71
+- Measurement after recognition - choice between the cost model and the revaluation model: 72
+- Measurement after Recognition - Cost Model: 73 | 74
+- Revaluation Model: 75 | 76 | 77 | 78 | 79 | 80 | 81 | 82 | 83 | 84 | 85 | 86 | 87
+- Useful Life (Finite/Indefinite): 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96
+- Amortization Period and Method: 97 | 98 | 98C | 98B | 98A | 99
+- Residual Value / Review of Amortization Period and Method: 100 | 101 | 102 | 103 | 104 | 105 | 106
+- Intangible Assets with Indefinite Useful Lives: 107 | 108 | 109 | 110
+- Impairment Losses: 111
+- Retirements and Disposals: 112 | 113 | 114 | 115 | 115A | 116 | 117
+- Disclosure - General: 118 | 119 | 120 | 121 | 122 | 123
+- Disclosure - Revaluation Model: 124 | 125
+- Disclosure - Research and Development Expenditure and Other: 126 | 127 | 128
+- Transition requirements and effective date: 130C | 130F | 130G | 130H | 130I | 130J | 130K | 130L | 130M | 한130B.1 | 한130B.2
+
+## 1039 Financial Instruments: Recognition and Measurement
+- Entities to Which the Standard Applies: 한2.1
+- Scope (Limited to Hedge Accounting): 2
+- Use of Terms Defined in Other Standards: 8
+- Definitions of Hedging Terms: 9
+- Application of Hedge Accounting Requirements (Relationship with IFRS 9): 71
+- Qualifying Hedging Instruments: 72 | 73
+- Designation of Hedging Instruments (Entire Instrument Principle and Exceptions): 74
+- Proportional Designation, Multiple Risks and Combinations of Hedging Instruments: 75 | 76 | 77
+- Qualifying Hedged Items: 78
+- Designation of Items with External Parties: 80
+- Designation of Financial Items as Hedged Items: 81 | 81A | 102H | 102I | 102Z1 | 102Z2
+- Designation of Non-Financial Items as Hedged Items: 82
+- Designation of Groups of Items as Hedged Items: 83 | 84 | AG101
+- Recognition of the offsetting effect of hedge accounting on gains and losses: 85
+- Types of Hedging Relationships: 86 | 87
+- Qualifying Criteria for Hedge Accounting: 88
+- Fair Value Hedge Accounting: 89
+- Presentation of Hedged Items in Portfolio Interest Rate Risk Hedges: 89A
+- Fair value hedge accounting: 90
+- Discontinuation of Fair Value Hedges: 91
+- Amortization of Fair Value Hedge Adjustments: 92
+- Fair Value Hedges of Unrecognized Firm Commitments: 93 | 94
+- Cash Flow Hedge Accounting: 95 | 96
+- Reclassification when Forecast Transaction Results in Financial Asset or Liability: 97
+- Treatment when Forecast Transaction Results in Non-Financial Asset or Liability (Basis Adjustment): 98 | 99 | 100
+- Discontinuation of Cash Flow Hedges: 101
+- Accounting for hedges of a net investment in a foreign operation: 102
+- Interest Rate Benchmark Reform Phase 2 - Changes to Hedge Designation: 102G | 102F | 102E | 102D | 102B | 102A | 102C | 102U
+- End of application: 102J | 102K | 102L | 102M | 102O
+- Interest Rate Benchmark Reform Phase 1 - Exceptions and Cessation of Application: 102N
+- Hedge accounting: 102P | 102Q | 102R | 102S | 102T | AG102 | AG103 | AG104 | AG106 | AG111 | AG112
+- Interest Rate Benchmark Reform Phase 2 - Accounting for Qualifying Hedging Relationships: 102V~102Z3
+- Effective date: 한103C.1~한103C.2
+- Transition for Interest Rate Benchmark Reform Amendments: 108G | 108D | 108K
+- Qualifying Hedging Instruments (Application Guidance): AG94~AG97
+- Qualifying Hedged Items (Application Guidance): AG98~AG99
+- Designation of One-Sided Risk (Intrinsic Value of Options): AG99BA
+- Separately Identifiable and Reliably Measurable Risk Components of Financial Items: AG99C~AG99F
+- Hedges of Non-Financial Items and Hedge Ratio: AG100
+- Assessing Hedge Effectiveness (80-125% Threshold): AG105
+- Hedge Effectiveness Assessment Methods and Eligible Risks: AG107~AG110
+- Timing of Discontinuing Hedge Accounting: AG113
+- Fair Value Hedge Accounting for Portfolio Interest Rate Risk: AG114~AG132
+- Background information: IE1 | IE2 | IE3 | IE4 | IE5 | IE6 | IE7 | IE8
+- Accounting treatment: IE9 | IE10
+- End of January (31 January 20X1): IE11 | IE12 | IE13 | IE14 | IE15
+- Beginning of February: IE16 | IE17 | IE18 | IE19 | IE20 | IE21 | IE22
+- End of February (28 February 20X1): IE23 | IE24 | IE25 | IE26
+- End of March (31 March 20X1): IE27 | IE28 | IE29 | IE30
+- Summary: IE31
+- Cash flow hedges: 102W | 102X
+- Group of items: 102Y | 102Z
+- Effective date and transition: 103E | 103G | 103K | 103Q | 103R | 103T | 103U | 108H | 108I | 108J
+- Assessment of hedge effectiveness: AG113A
+
+## 1040 Investment Property
+- Objective and Scope: 1~한2.1
+- Scope: 2 | 4
+- Definitions: 5
+- Classification of Investment Property and Owner-Occupied Property: 7 | 8 | 9
+- Separating Mixed-Use Property: 10
+- Classification when Ancillary Services Are Provided: 11 | 12 | 13
+- Classification Judgments and Business Combinations: 14 | 14A | 15
+- Recognition: 16 | 17 | 18 | 19 | 19A
+- Initial Measurement at Recognition: 20 | 21
+- Costs Excluded from Cost and Deferred Payment: 23 | 24
+- Acquisition by Exchange and Measurement of Right-of-Use Assets: 27 | 28 | 29 | 29A
+- Subsequent Measurement - Accounting Policy Choice: 30 | 31
+- Mandatory fair value measurement and recommended use of independent valuers: 32
+- Measurement of Investment Property Linked to Liabilities: 32C | 32B | 32A
+- Fair Value Model: 33 | 35 | 48
+- Assumptions in Fair Value Measurement: 40 | 40A | 41
+- Avoiding Double Counting in Fair Value Determination: 50
+- Recognition of a Liability when Expected Cash Outflows Exceed Expected Cash Inflows: 52
+- When Fair Value Cannot Be Measured Reliably: 53 | 53A | 53B
+- Continued Application of the Fair Value Model: 54 | 55
+- Cost model: 56
+- Requirements for Transfers: 57 | 58
+- Accounting for Transfers - Overview of Cost and Fair Value Models: 59 | 60
+- Transfer from Owner-Occupied Property to Investment Property (Fair Value): 61 | 62
+- Transfers from Inventories and on Completion of Self-Constructed Property: 63 | 64 | 65
+- Disposal and Derecognition: 66 | 67 | 68 | 69
+- Disposal Consideration, Impairment and Compensation: 70 | 71 | 72 | 73
+- Disclosure - Common Requirements: 74 | 75
+- Disclosure - Fair Value Model: 76 | 77 | 78
+- Disclosure - Cost Model: 79
+- Transition and Effective Date: 84E | 84D | 84C | 84B | 84A | 85G | 85F | 85E | 85D | 85C | 85H
+- Effective date: 한85.1
+- Deleted: 3 | 34 | 84 | 85 | 85B | 85A
+
+## 1101 First-time Adoption of International Financial Reporting Standards
+- Objective: 1
+- Scope: 한2.1 | 2
+- Definition of First K-IFRS Financial Statements: 3
+- Exemptions not applicable because the entity is not a first-time adopter: 4
+- Resuming K-IFRS Application after Previously Applying and Stopping: 4A | 4B
+- Recognition of IFRS-Compliant Financial Statements as K-IFRS: 한5.1
+- Not Applicable to Changes in Accounting Policies: 5
+- Opening K-IFRS Statement of Financial Position: 6
+- Consistent Application of Accounting Policies: 7
+- Prohibition on Applying Superseded Standards and Early Application: 8
+- Transitional Provisions Not Applicable: 9
+- Four Principles for Preparing the Opening Statement of Financial Position: 10
+- Recognition of Transition Adjustments in Retained Earnings: 11
+- Two Types of Exceptions to the Principles: 12
+- Overview of Exceptions to Retrospective Application: 13
+- Estimates (Mandatory Exception): 14 | 15 | 16 | 17
+- Optional Application of Exemptions: 18
+- No Exemptions from Presentation and Disclosure: 20
+- Comparative information: 21
+- Comparative and Historical Summary Information Not Under K-IFRS: 22
+- Explanation of Transition and Disclosure of Discontinuation/Resumption: 23 | 23A | 23B
+- Reconciliations - Equity and Total Comprehensive Income: 24
+- Detailed Presentation of Reconciliations and Distinguishing Errors: 25 | 26
+- Disclosure when IAS 8 Not Applied and Prior Periods Not Presented: 27 | 28
+- Updating when Policies or Exemptions Change During Adoption Period: 27A
+- Disclosure of Designation of Financial Assets and Financial Liabilities: 29 | 29A
+- Disclosure of Use of Fair Value as Deemed Cost: 30
+- Disclosure of deemed cost of investments in subsidiaries, joint ventures and associates: 31
+- Disclosure of Deemed Cost for Oil and Gas Assets, Rate Regulation and Hyperinflation: 31B | 31A | 31C
+- Additional Reconciliations in Interim Financial Reports: 32
+- Disclosure of Material Information in Interim Financial Reports: 33
+- Effective date: 한34.1 | 36 | 37 | 39 | 39A | 39AB | 39AC | 39AD | 39AE | 39AF | 39AG | 39AH | 39AI | 39AJ | 39AK | 39C | 39E | 39H | 39I | 39J | 39L | 39M | 39N | 39O | 39P | 39Q | 39R | 39S | 39T | 39V | 39W | 39X | 39Y | 39Z
+- Replacement of Previous Standard: 40
+- Appendix B - List of Exceptions to Retrospective Application: B1
+- Derecognition of Financial Assets and Liabilities (Mandatory Exception): B2~B3
+- Hedge Accounting (Mandatory Exception): B4~B6
+- Non-Controlling Interests (Mandatory Exception): B7
+- Classification and Measurement of Financial Instruments (Mandatory Exception): B8~B8C
+- Impairment of Financial Assets (Mandatory Exception): B8D~B8G
+- Embedded Derivatives (Mandatory Exception): B9
+- Government Loans (Mandatory Exception): B10~B12
+- Insurance Contracts (Mandatory Exception): B13
+- Deferred Tax Related to Leases and Decommissioning Liabilities (Mandatory Exception): B14
+- Appendix C - Business Combinations Exemption: C1
+- Fair Value Adjustments and Goodwill Translation in Business Combinations: C2~C3
+- Consequences of Not Restating Business Combinations: C4
+- Extension of Exemption to Interests in Associates, Joint Ventures and Joint Operations: C5
+- Appendix D - List of Exemptions: D1
+- Exemption for Share-Based Payment Transactions: D2~D3
+- Deemed Cost - Fair Value or Revaluation: D5~D8
+- Deemed Cost - Specific Events, Oil and Gas, Rate Regulation: D8A~D8B
+- Leases Exemption: D9~D9E
+- Cumulative Translation Differences Exemption: D12~D13A
+- Investments in Subsidiaries, Joint Ventures and Associates Exemption: D14~D15A
+- Assets and Liabilities of Subsidiaries, Associates and Joint Ventures: D16~D17
+- Compound Financial Instruments Exemption: D18
+- Exemption for Designation of Previously Recognized Financial Instruments: D19~D19C
+- Exemption for Fair Value Measurement at Initial Recognition: D20
+- Exemption for Changes in Decommissioning Liabilities: D21~D21A
+- Exemption for Transitional Provisions on Service Concessions, Borrowing Costs, Stripping Costs etc.: D22~D25
+- Severe Hyperinflation Exemption: D26~D30
+- Exemption for Joint Arrangements, Stripping Costs and Designation of Non-Financial Items: D31~D33
+- Exemption for Revenue and Foreign Currency Advance Consideration: D34~D36
+- Appendix E - Short-Term Exemption from Restating Comparatives for IFRS 9: E1~E2
+- Appendix E - Short-Term Exemption for Uncertainty over Income Tax Treatments: E8
+- Derecognition of financial assets and financial liabilities: B2 | B3
+- Hedge accounting: B4 | B5 | B6
+- Classification and measurement of financial instruments: B8 | B8A | B8B | B8C
+- Impairment of financial assets: B8D | B8E | B8F | B8G
+- Government loans: B10 | B11 | B12
+
+## 1102 Share-based Payment
+- Objective: 1
+- Application: 한2.1
+- Scope: 2 | 3A | 4 | 5 | 6 | 6A
+- Recognition: 7 | 8 | 9
+- Overview of Equity-Settled Measurement: 10 | 11 | 12 | 13 | 13A
+- Services Received (Immediate Vesting and Vesting Period): 14 | 15
+- Determining Fair Value of Equity Instruments Granted: 16 | 17 | 18
+- Accounting for Vesting Conditions (Non-Market Vesting Conditions): 19 | 20
+- Accounting for Market Conditions and Non-Vesting Conditions: 21 | 21A
+- Reload Features and Accounting after Vesting Date: 22 | 23
+- When Fair Value Cannot Be Estimated Reliably (Intrinsic Value Method): 24 | 25
+- Modifications, Cancellations and Settlements of Equity Instruments Granted: 26 | 27 | 28 | 28A | 29
+- Cash-Settled Share-Based Payment Transactions: 30 | 31 | 32
+- Measurement of share appreciation rights liability: 33
+- Transactions with Net Settlement Feature for Tax Withholding: 33G | 33F | 33E | 33D | 33C | 33B | 33A | 33H
+- Transactions with Cash Settlement Alternatives (Overview): 34
+- Transactions where the Counterparty Has Choice of Settlement: 35 | 36 | 37 | 38 | 39 | 40
+- Transactions where the Entity Has Choice of Settlement: 41 | 42
+- Settlement accounting when there is no present obligation to settle in cash: 43
+- Share-Based Payment Transactions among Group Entities: 43D | 43C | 43B | 43A
+- Disclosure: 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52
+- Transition, Effective Date and Supersession: 59B | 59A | 61 | 63 | 63E | 63D | 63C | 63B | 63A | 64
+- Application Guidance on Modifications: B42~B44
+- Application Guidance on Reclassification from Cash-Settled to Equity-Settled: B44A~B44C
+- Appendix A - Defined Terms: A
+- Estimating the fair value of equity instruments granted: B1
+- Shares: B2 | B3
+- Share options: B4 | B5 | B6 | B7 | B8 | B9 | B10
+- Factors in option pricing models: B11 | B12 | B13 | B14 | B15
+- Expected early exercise: B16 | B17 | B18 | B19 | B20 | B21
+- Expected volatility: B22 | B23 | B24 | B25
+- Newly listed entities: B26
+- Unlisted entities: B27 | B28 | B29 | B30
+- Expected dividends: B31 | B32 | B33 | B34 | B35 | B36
+- Risk-free rate: B37
+- Capital structure effects: B38 | B39 | B40 | B41
+- Modification of equity-settled share-based payment arrangements: B42
+- Application guidance: B43 | B44
+- Modification of terms that changes classification of a share-based payment transaction from cash-settled to equity-settled: B44A | B44B | B44C
+- Share-based payment transactions among group entities (2009 amendments): B45 | B46 | B47
+- Share-based payment arrangements involving an entity's own equity instruments: B48 | B49 | B50
+- Share-based payment arrangements involving equity instruments of the parent: B51 | B52
+- Parent granting rights to its own equity instruments to employees of a subsidiary: B53 | B54
+- Subsidiary granting its employees rights to equity instruments of the parent: B55
+- Share-based payment arrangements with cash-settled awards to employees: B56 | B57 | B58
+- Employee transfers between group entities: B59 | B60 | B61
+- Effective date: 한60.1 | 한60.2
+- Deleted: 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 62
+
+## 1103 Business Combinations
+- Objective: 1
+- Application: 한2.1
+- Scope: 2 | 2A
+- Identifying a Business Combination: 3 | B5 | B6
+- Applying the Acquisition Method: 4 | 5
+- Identifying the Acquirer: 6 | 7 | B13 | B14 | B15 | B16 | B17 | B18
+- Determining the Acquisition Date: 8 | 9
+- Recognition Principle: 10
+- Recognition Conditions: 11 | 12
+- Recognition of Intangible Assets Not Recognized by the Acquiree: 13 | 14
+- Classifying or Designating Acquired Assets and Liabilities: 15 | 16
+- Exceptions to Classification Principle (Leases and Insurance): 17
+- Measurement Principle (Fair Value): 18
+- Measurement of Non-Controlling Interests: 19 | IE44A
+- Measurement principles: 20
+- Exceptions to Recognition and Measurement Principles; Provisions and Contingent Liabilities: 21 | 21B | 21A | 21C
+- Recognition of Contingent Liabilities (Exception to Recognition Principle): 22 | 23
+- Non-Recognition of Contingent Assets: 23A
+- Income Taxes (Exception to Both Recognition and Measurement Principles): 24 | 25
+- Employee Benefits (Exception): 26
+- Indemnification Assets (Exception): 27
+- Recognition and measurement of indemnification assets related to items subject to exceptions: 28
+- Leases where the Acquiree Is the Lessee: 28B | 28A
+- Reacquired Rights (Exception to Measurement Principle): 29
+- Share-Based Payment Transactions (Exception): 30
+- Assets Held for Sale and Insurance Contracts (Exceptions): 31 | 31A
+- Recognition and Measurement of Goodwill: 32 | 33
+- Bargain Purchase Gain: 34 | 35 | 36 | IE45 | IE46 | IE47 | IE48 | IE49
+- Measurement of Consideration Transferred: 37 | 38 | B20
+- Contingent Consideration: 39 | 40
+- Business Combination Achieved in Stages: 41 | 42 | 42A
+- Business Combination Achieved without Transfer of Consideration: 43 | 44
+- Measurement Period (Provisional Amounts): 45 | 46
+- Accounting for Measurement Period Adjustments: 47 | 48 | 49
+- Adjustments after the Measurement Period: 50
+- Assessing What Is Part of the Business Combination; Acquisition-Related Costs: 51 | 52 | 53
+- Subsequent Measurement; Reacquired Rights: 54 | 55
+- Subsequent Measurement of Contingent Liabilities: 56
+- Subsequent Measurement of Indemnification Assets: 57
+- Subsequent Measurement of Contingent Consideration: 58
+- Disclosure: 59 | 60 | 61 | 62 | 63 | B64 | B65 | B66 | B67
+- Reference to IFRS 9: 67A
+- Business Combinations of Entities under Common Control: B1~B4
+- Identifying a Business Combination (Obtaining Control): B5~B6
+- Definition of a Business (Inputs, Processes, Outputs): B7~B8A
+- Concentration Test (Optional Test): B7A~B7C
+- Assessing Whether an Acquired Process Is Substantive: B11~B12D
+- Application Guidance on Identifying the Acquirer: B13~B18
+- Reverse Acquisitions: B19~B27 | B19 | IE1 | IE2 | IE3
+- Identifying Intangible Assets (Separability, Contractual-Legal Criteria): B31~B34
+- Reacquired Rights (Application Guidance): B35~B36
+- Assembled Workforce and Goodwill: B37~B40
+- Assets with Uncertain Cash Flows and Assets Subject to Operating Leases: B41~B42
+- Measuring Fair Value of Non-Controlling Interests: B44~B45
+- Assessing Separate Transactions and Settlement of Pre-Existing Relationships: B50~B53
+- Contingent Payments to Employees or Selling Shareholders: B54~B55
+- Allocation of Replacement Share-Based Payment Awards: B56~B62
+- Other Standards Governing Subsequent Measurement and Accounting: B63
+- Application Guidance on Disclosures: B64~B67
+- Business combinations of entities under common control: B1 | B2 | B3 | B4
+- Definition of a business: B7 | IE73
+- Optional concentration test to identify concentration of fair value: B7A | B7B | B7C
+- Elements of a business: B8 | B8A | B9
+- Perspective for determining whether it is a business: B11
+- Assessment of whether an acquired process is substantive: B12 | B12A | B12B | B12C | B12D
+- Preparation and presentation of consolidated financial statements: B21 | B22
+- Non-controlling interests: B23 | B24 | IE11 | IE12 | IE13 | IE14 | IE15
+- Earnings per share: B25 | B26 | B27 | IE9 | IE10
+- Intangible assets: B31 | B32 | B33 | B34
+- Reacquired rights: B35 | B36
+- Unidentifiable assembled workforce and other items: B37 | B38 | B39 | B40
+- Assets with uncertain cash flows (valuation allowance): B41
+- Assets subject to operating leases when the acquiree is the lessor: B42
+- Acquirer does not intend to use the asset or intends to use it differently from other market participants: B43
+- Non-controlling interests in the acquiree: B44 | B45
+- Acquisition-date fair value of the acquirer's interest in the acquiree determined using valuation techniques…: B46
+- Special considerations in applying the acquisition method to combinations of mutual entities: B47 | B48 | B49
+- Determining whether a transaction is part of the business combination: B50
+- Business combination in which the acquirer and acquiree have a pre-existing relationship that is effectively settled: B51 | B52 | B53
+- Contingent payment arrangements for employees or selling shareholders: B54 | B55
+- Acquirer share-based payment transactions exchanged for awards held by the acquiree's employees: B56 | B57 | B58 | B59 | B60 | B61 | B62
+- Share-based payment transactions of the acquiree settled in the acquiree's equity instruments: B62A | B62B
+- Transitional provisions for business combinations before application of the Standard: B69
+- Measurement of goodwill: IE6
+- Disclosure requirements: IE72
+- Measuring the fair value of consideration transferred: IE4 | IE5
+- Consolidated statement of financial position at 30 September 20X6: IE7 | IE8
+- Identifiable intangible assets: IE16 | IE17
+- Marketing-related intangible assets: IE18
+- Trademarks, trade names, service marks, collective marks and certification marks: IE19 | IE20 | IE21
+- Internet domain names: IE22
+- Customer-related intangible assets: IE23
+- Customer lists: IE24
+- Order backlog or production backlog: IE25
+- Customer contracts and related customer relationships: IE26 | IE27 | IE28 | IE29
+- Example: IE30
+- Non-contractual customer relationships: IE31
+- Artistic-related intangible assets: IE32 | IE33
+- Contract-based intangible assets: IE34
+- Servicing contracts (e.g., mortgage servicing contracts): IE35 | IE36
+- Employment contracts: IE37
+- Right-of-use: IE38
+- Technology-based intangible assets: IE39
+- Computer software and mask works: IE40 | IE41
+- Databases, including title registers: IE42 | IE43
+- Trade secrets such as confidential formulas, processes and recipes: IE44
+- Measurement of non-controlling interests including preference shares: IE44B | IE44E
+- Illustrative examples and implementation guidance: IE44C | IE44D | IE44I
+- First variation (example): IE44F | IE44G
+- Second variation: IE44H | IE44J
+- Measurement period: IE50 | IE51 | IE52 | IE53
+- Settlement of pre-existing relationships: IE54 | IE55 | IE56 | IE57
+- Contingent payments to employees: IE58 | IE59 | IE60
+- Replacement awards: IE62 | IE64 | IE65 | IE66 | IE67 | IE68 | IE69 | IE70 | IE71
+- Example 1: IE63
+- Example A - Acquisition of real estate: IE74 | IE75 | IE76 | IE77 | IE78 | IE79 | IE80 | IE81 | IE82 | IE83 | IE84 | IE85 | IE86
+- Example B - Acquisition of a potential new drug substance: IE87 | IE88 | IE89 | IE90 | IE91 | IE92
+- Example C - Acquisition of a biotechnology company: IE93 | IE94 | IE95 | IE96 | IE97
+- Example D - Acquisition of a TV station: IE98 | IE99 | IE100
+- Example E - Acquisition of a closed production facility: IE101 | IE102 | IE103
+- Example F - Distribution business licence: IE104 | IE105 | IE106
+- Example G - Acquisition of a brand: IE107 | IE108 | IE109
+- Example H - Acquisition of a loan portfolio: IE110 | IE111 | IE112 | IE113 | IE114 | IE115 | IE116 | IE117
+- Example I - Determining the fair value of gross assets acquired: IE118 | IE119 | IE120 | IE121 | IE122 | IE123
+- Effective date: 64B | 64C | 64E | 64F | 64G | 64I | 64J | 64K | 64L | 64M | 64N | 64O | 64P | 64Q | 한64.1
+- Transitional provisions: 65 | 65A | 65B | 65C | 65D | 65E | 66
+- Income taxes: 67
+- Superseding of Standards: 68
+- Deleted: B10 | B28 | B29 | B68
+
+## 1105 Non-current Assets Held for Sale and Discontinued Operations
+- Objective of the standard: 1
+- Entities to Which the Standard Applies: 한2.1
+- Scope (classification, presentation, measurement): 2
+- Restriction on reclassifying non-current assets as current assets: 3
+- Definition and measurement of disposal groups: 4
+- Assets excluded from measurement requirements: 5
+- Extension to assets held for distribution to owners: 5A
+- Scope of disclosure requirements: 5B
+- Classification principle : held for sale: 6
+- Available for immediate sale; sale highly probable: 7
+- Criteria for highly probable sale: 8
+- Sale plan involving loss of control of a subsidiary: 8A
+- Extension of period to sell beyond one year: 9
+- Exchange transactions treated as sales: 10
+- Classification as held for sale at acquisition date: 11
+- Criteria met after the reporting period: 12
+- Classification as held for distribution to owners: 12A
+- Non-current assets to be abandoned: 13 | 14
+- Measurement of assets held for sale: 15
+- Measurement of assets held for distribution: 15A
+- Measurement of newly acquired assets: 16
+- Sale beyond one year; present value of costs to sell: 17
+- Measurement immediately before initial classification: 18
+- Assets and liabilities excluded from remeasurement: 19
+- Impairment losses and reversals (individual assets): 20 | 21
+- Reversals of impairment losses (disposal group): 22
+- Allocation order of impairment losses: 23
+- Unrecognised gains and losses before date of sale: 24
+- Cessation of depreciation: 25
+- Change in classification (criteria no longer met): 26
+- Direct reclassification between held for sale and held for distribution: 26A
+- Measurement on ceasing classification: 27
+- Treatment of adjustments on reclassification: 28
+- Removal of assets from a disposal group: 29
+- Presentation and disclosure principles: 30
+- Component of an entity: 31
+- Definition of discontinued operations: 32
+- Disclosures for discontinued operations: 33
+- Discontinued operations presented in a separate statement: 33A
+- Restatement of prior period financial statements: 34
+- Adjustments to prior period discontinued operation amounts: 35
+- Reclassification on ceasing discontinued operation classification: 36
+- Loss of control of a subsidiary and discontinued operations disclosure: 36A
+- Remeasurement gains and losses included in continuing operations: 37
+- Presentation of assets held for sale in the statement of financial position: 38
+- Disclosure exemption for newly acquired subsidiaries: 39
+- No reclassification of prior period statements of financial position: 40
+- Additional disclosures (classification, period to sell): 41
+- Disclosure on change to plan of sale: 42
+- Appendix A - Defined Terms: A
+- Appendix B : Extension of period to complete a sale: B1
+- Effective date: 44B | 44C | 44D | 44E | 44G | 44H | 44I | 44K | 44L | 44M | 한44A.1 | 한44A.2
+
+## 1107 Financial Instruments: Disclosures
+- Objective: 1 | 2
+- Application: 한3.1
+- Scope: 3 | 4 | 5 | 5A | 5B | 5C | 5D | B40 | B41
+- Classes of financial instruments and level of disclosure: 6 | B1 | B2 | B3
+- Significance of financial instruments for financial position and performance: 7
+- Carrying amounts by category of financial assets and liabilities: 8
+- Financial assets and liabilities designated at FVTPL: 9 | 10 | 10A
+- Disclosure of methods used to determine the effects of changes in credit risk: 11
+- Equity investments designated at FVOCI: 11B | 11A
+- Reclassification: 12C | 12B | 12D
+- Offsetting financial assets and financial liabilities: 13E | 13D | 13C | 13B | 13A | 13F
+- Collateral: 14 | 15 | B8F | B8G
+- Allowance for credit losses (FVOCI loss allowance): 16A
+- Compound financial instruments; defaults and breaches: 17 | 18 | 19
+- Items of income, expense, gains and losses: 20 | 20A
+- Items of income, expense and profit or loss: 20B | 20C | 20D
+- Disclosure of accounting policies: 21
+- Hedge accounting disclosures: 21D | 21C | 21B | 21A | 22C | 22B | 22A | 23F | 23E | 23D | 23C | 23B | 23A
+- Disclosures for financial instruments designated as measured at fair value through profit or loss to manage credit risk: 24G
+- Uncertainty arising from interest rate benchmark reform: 24H
+- Additional disclosures about interest rate benchmark reform: 24I
+- Interest rate benchmark reform disclosures: 24E | 24D | 24C | 24B | 24A | 24F | 24J
+- Fair value disclosures: 25 | 26 | 28 | 29
+- Nature and extent of risks : general, qualitative and quantitative disclosures: 31 | 32 | 32A | 33 | 34
+- Additional information on quantitative disclosures (exposure during the period): 35
+- Credit risk exposure: 35G | 35F | 35E | 35D | 35C | 35B | 35A | 35M | 35N | 36 | B8H | B8I | B8J
+- Quantitative and qualitative information about amounts arising from expected credit losses: 35H | 35I | 35J | 35K
+- Credit risk : expected credit loss quantitative and qualitative information: 35L
+- Collateral and other credit enhancements obtained: 38
+- Liquidity risk: 39
+- Market risk : sensitivity analysis: 40 | 41 | B17 | B18 | B19 | B20 | B21
+- Disclosure when sensitivity analysis is unrepresentative of risk: 42
+- Disclosures on initial application of IFRS 9: 42G | 42F | 42E | 42D | 42C | 42B | 42A | 42S
+- Disclosures on transfers of financial assets: 42H
+- Initial application of IFRS 9: 42I | 42J | 42K | 42L | 42M | 42N | 42O | 42P | 42Q | 42R
+- Effective date and transition: 한44A.1~44JJ, 45 | 44AA | 44B | 44BB | 44CC | 44DD | 44EE | 44FF | 44GG | 44HH | 44II | 44K | 44L | 44LL | 44M | 44MM | 44NN | 44O | 44OO | 44P | 44PP | 44Q | 44R | 44X | 44Z | 44ZA | 한44A.2 | 한44A.3
+- Appendix A - Defined Terms: A
+- Application guidance : classes and level of disclosure: B1~B3
+- Other disclosures : accounting policies: B5
+- Nature and extent of risks arising from financial instruments: B6 | B11
+- Quantitative disclosures: B7 | B8
+- Credit risk management practices: B8A | B8B | B8C
+- Changes in the loss allowance: B8D | B8E
+- Maximum exposure to credit risk: B9 | B10
+- Quantitative disclosures about liquidity risk: B10A | B11A | B11B | B11C | B11D | B11E | B11F
+- Interest rate risk: B22
+- Foreign currency risk: B23 | B24
+- Other price risk: B25 | B26 | B27 | B28
+- Continuing involvement: B29 | B30 | B30A | B31
+- Transferred financial assets that are not derecognised in their entirety: B32
+- Types of continuing involvement: B33
+- Maturity analysis of undiscounted cash outflows to repurchase transferred assets: B34 | B35 | B36
+- Qualitative information: B37
+- Gains and losses on derecognition: B38
+- Supplementary information: B39
+- Recognised financial assets and financial liabilities within the scope of paragraph 13A...: B42
+- Gross amounts of recognised financial assets and financial liabilities within the scope of paragraph 13A...: B43
+- Disclosure of amounts offset under paragraph 42 of IAS 32: B44
+- Disclosure of net amounts presented in the statement of financial position: B45 | B46
+- Enforceable master netting arrangements or similar agreements not included in paragraph 13C(2)...: B47 | B48
+- Limit on the amounts disclosed in paragraph 13C(4): B49
+- Rights of set-off subject to an enforceable master netting arrangement or similar agreement: B50
+- Disclosure by type of financial instrument or counterparty: B51 | B52
+- Other matters: B53
+- Contracts referencing nature-dependent electricity: 30A | 30B | 30C
+- Deleted: 22 | 23 | 24
+
+## 1108 Operating Segments
+- Core principle: 1
+- Application: 한2.1
+- Scope: 2 | 3 | 4
+- Definition of operating segments and CODM: 5 | 6 | 7
+- Identification of operating segments (matrix organisation): 8 | 9 | 10
+- Identifying reportable segments: 11
+- Aggregation criteria: 12
+- Quantitative thresholds (10% test): 13
+- Aggregation of below-threshold segments; all other segments: 14 | 16
+- 75% test: 15
+- Consistency of reportable segments; practical limit on number: 17 | 18 | 19
+- Disclosure : general information: 20 | 21 | 22
+- Disclosure : segment profit or loss, assets and liabilities: 23 | 24
+- Measurement (management approach): 25 | 26 | 27
+- Disclosure : reconciliations: 28
+- Restatement of previously reported segment information: 29 | 30
+- Entity-wide disclosures : products and services: 31 | 32
+- Entity-wide disclosures : geographical areas: 33
+- Entity-wide disclosures : major customers: 34
+- Appendix A : Defined terms (operating segments): A
+- Effective Date and Transition: 35A | 36 | 36B | 36C | 한36.1 | 한36.2
+
+## 1109 Financial Instruments
+- Objective of the standard: 1.1
+- Application: 한2.1.1
+- Scope and scope exclusions: 2.1
+- Chapter 2 Scope: 2.2 | 2.3A | 2.3B
+- Loan commitments within scope: 2.3
+- Contracts to buy or sell non-financial items (own use exemption): 2.4~2.7
+- Initial recognition: 3.1.1 | B3.1.1 | B3.1.2
+- Regular way purchases and sales: 3.1.2
+- Section 3.2 Derecognition of financial assets: 3.2.1 | 3.2.2 | 3.2.4 | 3.2.5 | 3.2.7 | 3.2.8 | 3.2.9
+- Derecognition requirements for financial assets: 3.2.3
+- Evaluating transfer of risks and rewards and control: 3.2.6
+- Transfers that qualify for derecognition: 3.2.10 | 3.2.11 | 3.2.13 | 3.2.14 | B3.2.10 | B3.2.11
+- Gain or loss on derecognition: 3.2.12
+- Transfers not qualifying for derecognition; continuing involvement: 3.2.15~3.2.21
+- Derecognition of financial liabilities: 3.3.1~3.3.3 | B3.3.1 | B3.3.2 | B3.3.3 | B3.3.4 | B3.3.5 | B3.3.6 | B3.3.7 | B3.3.8 | B3.3.9 | B3.3.10 | B3.3.6A
+- Classification of financial assets (business model, SPPI): 4.1.1~4.1.2A
+- Meaning of principal and interest (SPPI): 4.1.3
+- FVTPL classification and FVOCI election: 4.1.4
+- Designation of financial assets at FVTPL (fair value option): 4.1.5
+- Classification of financial liabilities: 4.2.1
+- Designation of financial liabilities at FVTPL: 4.2.2
+- Embedded derivatives: 4.3.1~4.3.7 | B4.3.1 | B4.3.2 | B4.3.3 | B4.3.4 | B4.3.5 | B4.3.6 | B4.3.7 | B4.3.8
+- Reclassification: 4.4.1~4.4.2
+- Initial measurement: 5.1.1 | B5.1.1 | B5.1.2 | B5.1.2A
+- Section 5.1 Initial measurement: 5.1.1A | 5.1.2 | 5.1.3
+- Subsequent measurement of financial assets and impairment: 5.2.1~5.2.2
+- Effective interest method (interest revenue): 5.4.1
+- Effective interest method: 5.4.2 | B5.4.1 | B5.4.2 | B5.4.3 | B5.4.4 | B5.4.5 | B5.4.6 | B5.4.7
+- Modification of contractual cash flows: 5.4.3
+- Write-off: 5.4.4 | B5.4.9
+- Changes in the basis for determining contractual cash flows as a result of interest rate benchmark reform: 5.4.5 | 5.4.6 | 5.4.7 | 5.4.8 | 5.4.9
+- Recognition of expected credit losses (loss allowance): 5.5.1~5.5.2
+- General approach (three stages): 5.5.3~5.5.5
+- Assessing significant increase in credit risk: 5.5.9~5.5.11
+- Purchased or originated credit-impaired assets (POCI): 5.5.13~5.5.14
+- Simplified approach (trade receivables, contract assets, lease receivables): 5.5.15~5.5.16
+- Measurement of expected credit losses: 5.5.17~5.5.20
+- Accounting for reclassification of financial assets: 5.6.1~5.6.7
+- Recognition principles for gains and losses: 5.7.1
+- Section 5.7 Gains and losses: 5.7.1A | 5.7.2 | 5.7.3 | 5.7.4
+- Equity instruments : OCI election: 5.7.5~5.7.6
+- Changes in own credit risk of liabilities at FVTPL: 5.7.7~5.7.9
+- Gains and losses on FVOCI debt instruments: 5.7.10~5.7.11
+- Objective of hedge accounting: 6.1.1
+- Section 6.1 Objective and scope of hedge accounting: 6.1.2 | 6.1.3
+- Hedging instruments: 6.2.1~6.2.4
+- Hedged items: 6.3.1~6.3.5
+- Designation of a component of a hedged item: 6.3.7
+- Qualifying Criteria for Hedge Accounting: 6.4.1
+- Section 6.5 Accounting for qualifying hedging relationships: 6.5.1 | 6.5.3 | 6.5.4 | 6.5.5 | 6.5.6 | 6.5.7
+- Types of hedging relationships: 6.5.2
+- Fair Value Hedge Accounting: 6.5.8~6.5.10
+- Cash Flow Hedge Accounting: 6.5.11~6.5.12
+- Hedge of a net investment in a foreign operation: 6.5.13~6.5.14
+- Time value of options, forward element, foreign currency basis spread: 6.5.15~6.5.16
+- Hedges of groups of items: 6.6.1~6.6.6
+- Option to designate credit exposures at FVTPL: 6.7.1~6.7.4
+- Interest rate benchmark reform : temporary exceptions (Phase 1): 6.8.1~6.8.13
+- Interest rate benchmark reform : temporary exceptions (Phase 2): 6.9.1~6.9.13
+- Transition (retrospective application): 7.2.1
+- Assessment of significant increases in credit risk since initial recognition: IE6
+- Recognition and measurement of expected credit losses: IE48
+- Scenario 1 : reclassification from amortised cost measurement category to fair value through profit or loss measurement category: IE109
+- Scenario 2 : reclassification from fair value through profit or loss measurement category to amortised cost measurement category: IE110
+- Scenario 3 : reclassification from amortised cost measurement category to fair value through other comprehensive income measurement category: IE111
+- Scenario 4 : reclassification from fair value through other comprehensive income measurement category to amortised cost measurement category: IE112
+- Scenario 5 : reclassification from fair value through profit or loss measurement category to fair value through other comprehensive income measurement category: IE113
+- Scenario 6 : reclassification from fair value through other comprehensive income measurement category to fair value through profit or loss measurement category: IE114
+- Financial liabilities at fair value through profit or loss: IE1 | IE2 | IE3 | IE4 | IE5
+- Example 1 : Significant increase in credit risk: IE7 | IE8 | IE9 | IE10 | IE11
+- Example 2 : No significant increase in credit risk: IE12 | IE13 | IE14 | IE15 | IE16 | IE17
+- Example 3 : Fully collateralised financial asset: IE18 | IE19 | IE20 | IE21 | IE22 | IE23
+- Example 4 : Publicly offered investment-grade bond: IE24 | IE25 | IE26 | IE27 | IE28
+- Example 5 : Degree of response to changes in credit risk: IE29 | IE30 | IE31
+- Individual assessment: IE32 | IE33 | IE34 | IE35 | IE36
+- Assessment on a collective basis: IE37
+- Region 2: IE38
+- Region 3: IE39
+- Example 6 : Comparison with the maximum initial credit risk: IE40 | IE41 | IE42
+- Scenario 1: IE43 | IE44 | IE49 | IE50
+- Scenario 2: IE45 | IE46 | IE47 | IE51 | IE52
+- Example 9 : Measurement of 12-month expected credit losses using a loss rate approach: IE53 | IE54 | IE55 | IE56 | IE57
+- Example 10 : Revolving credit facility: IE58 | IE59 | IE60 | IE61 | IE62 | IE63 | IE64 | IE65
+- Example 11 : Modification of contractual cash flows: IE66 | IE67 | IE68 | IE69 | IE70 | IE71 | IE72 | IE73
+- Example 12 : Provision matrix: IE74 | IE75 | IE76 | IE77
+- Example 13 : Debt instrument measured at fair value through other comprehensive income: IE78 | IE79 | IE80 | IE81
+- Example 14 : FVOCI measurement category, foreign currency translation, fair value hedge risk…: IE82 | IE83 | IE84 | IE85 | IE86 | IE87 | IE88 | IE89 | IE90 | IE91 | IE92 | IE93 | IE94 | IE95 | IE96 | IE97 | IE98 | IE99 | IE100 | IE101 | IE102
+- Reclassification of financial assets (Section 5.6): IE103
+- Example 15 : Reclassification of financial assets: IE104 | IE105 | IE106 | IE107 | IE108
+- Hedge accounting for aggregated exposures: IE115
+- Facts: IE116 | IE117 | IE118 | IE128 | IE129 | IE130 | IE138 | IE139 | IE140
+- Accounting method: IE119 | IE120 | IE121 | IE122 | IE123 | IE124 | IE125 | IE126 | IE127 | IE131 | IE132 | IE134 | IE135 | IE136 | IE137 | IE141 | IE142 | IE143 | IE144 | IE145 | IE146 | IE147
+- Continuation of hedging relationships (example): IE133
+- Contracts to buy or sell non-financial items: 2.8
+- All transfers: 3.2.22 | 3.2.23 | B3.2.14 | B3.2.15
+- Section 3.3 Derecognition of financial liabilities: 3.3.4 | 3.3.5
+- Section 4.4 Reclassification: 4.4.3
+- Section 5.2 Subsequent measurement of financial assets: 5.2.3
+- Section 5.3 Subsequent measurement of financial liabilities: 5.3.1 | 5.3.2
+- General approach: 5.5.6 | 5.5.7 | 5.5.8
+- Modified financial assets: 5.5.12
+- Designation of hedging instruments: 6.2.5 | 6.2.6 | B6.2.5 | B6.2.6
+- Qualifying Hedged Items: 6.3.6 | B6.3.1 | B6.3.2 | B6.3.3 | B6.3.4 | B6.3.5 | B6.3.6
+- Section 6.10 Contracts referencing nature-dependent electricity: 6.10.1 | 6.10.2
+- Effective date: 한7.1.1 | 7.1.2 | 7.1.4 | 7.1.5 | 7.1.6 | 7.1.7 | 7.1.8 | 7.1.9 | 7.1.10 | 7.1.11 | 7.1.12 | 7.1.13 | 7.1.14 | 7.1.15
+- Transitional provisions: 7.2.2
+- Transition provisions for classification and measurement (Chapters 4 and 5): 7.2.3 | 7.2.4 | 7.2.5 | 7.2.6 | 7.2.7 | 7.2.8 | 7.2.9 | 7.2.10 | 7.2.11 | 7.2.12 | 7.2.13 | 7.2.14 | 7.2.15 | 7.2.16 | 7.2.14A
+- Impairment: 7.2.17 | 7.2.18 | 7.2.19 | 7.2.20 | B7.2.2 | B7.2.3 | B7.2.4
+- Transition for hedge accounting: 7.2.21 | 7.2.22 | 7.2.23 | 7.2.24 | 7.2.25 | 7.2.26
+- Presentation of gains or losses on financial liabilities designated as at fair value through profit or loss...: 7.2.27
+- Transition provisions for prepayment features with negative compensation: 7.2.29 | 7.2.30 | 7.2.31 | 7.2.32 | 7.2.33 | 7.2.34
+- Transition provisions for annual improvements: 7.2.35
+- Transition requirements for IFRS 17 issued in April 2021: 7.2.36 | 7.2.37 | 7.2.38 | 7.2.39 | 7.2.40 | 7.2.41 | 7.2.42
+- Transition requirements for 'Interest Rate Benchmark Reform - Phase 2': 7.2.43 | 7.2.44 | 7.2.45 | 7.2.46
+- Transition for amendments to classification and measurement of financial instruments: 7.2.47 | 7.2.48 | 7.2.49
+- Transition requirements for 'Annual Improvements to IFRS Accounting Standards - Volume 11': 7.2.50
+- Transition requirements for 'Contracts Referencing Nature-dependent Electricity': 7.2.51 | 7.2.52 | 7.2.53
+- Superseding of other Standards: 7.3.1
+- Scope: B2.1 | B2.2 | B2.3 | B2.4 | B2.5 | B2.6
+- Contracts referencing nature-dependent electricity: B2.7 | B2.8
+- Date of initial recognition or derecognition: B3.1.2A
+- Regular way purchase or sale of financial assets: B3.1.3 | B3.1.4 | B3.1.5 | B3.1.6
+- Derecognition of financial assets: B3.2.1
+- Retaining contractual rights to the cash flows of a financial asset, but assuming a contractual obligation to pay the cash flows to one or more…: B3.2.2 | B3.2.3
+- Assessment of the transfer of risks and rewards of ownership: B3.2.4 | B3.2.5 | B3.2.6
+- Assessment of transfer of control: B3.2.7 | B3.2.8 | B3.2.9
+- Transfers that do not qualify for derecognition: B3.2.12
+- Continuing involvement in transferred assets: B3.2.13
+- Example: B3.2.16 | B3.2.17
+- Business model for managing financial assets: B4.1.1 | B4.1.2 | B4.1.3 | B4.1.2A | B4.1.2B
+- Business model whose objective is to hold assets to collect contractual cash flows: B4.1.4 | B4.1.2C | B4.1.3A | B4.1.3B
+- Business model whose objective is achieved by both collecting contractual cash flows and selling financial assets…: B4.1.4A | B4.1.4B | B4.1.4C
+- Other business models: B4.1.5 | B4.1.6
+- Contractual cash flows that are solely payments of principal and interest: B4.1.7 | B4.1.8 | B4.1.9 | B4.1.7A | B4.1.7B | B4.1.8A
+- Consideration for the time value of money: B4.1.9A | B4.1.9B | B4.1.9C | B4.1.9D | B4.1.9E
+- Contractual terms that change the timing or amount of contractual cash flows: B4.1.10 | B4.1.11 | B4.1.12 | B4.1.13 | B4.1.14 | B4.1.15 | B4.1.16 | B4.1.17 | B4.1.18 | B4.1.19 | B4.1.10A | B4.1.12A | B4.1.16A
+- Contractually linked instruments: B4.1.20 | B4.1.21 | B4.1.22 | B4.1.23 | B4.1.24 | B4.1.25 | B4.1.26 | B4.1.20A
+- Financial assets or financial liabilities at fair value through profit or loss...: B4.1.27 | B4.1.28
+- Designation that eliminates or significantly reduces an accounting mismatch: B4.1.29 | B4.1.30 | B4.1.31 | B4.1.32
+- Group of financial instruments managed and performance evaluated on a fair value basis: B4.1.33 | B4.1.34 | B4.1.35 | B4.1.36
+- Financial instruments containing embedded derivatives: B4.3.9 | B4.3.10
+- Reassessment of embedded derivatives: B4.3.11 | B4.3.12
+- Reclassification of financial assets: B4.4.1 | B4.4.2 | B4.4.3 | B5.6.1 | B5.6.2
+- Subsequent measurement: B5.2.1 | B5.2.2 | B5.2.2A
+- Investments in equity instruments and contracts on those investments: B5.2.3 | B5.2.4 | B5.2.5 | B5.2.6
+- Transaction costs: B5.4.8
+- Collective and individual assessment: B5.5.1 | B5.5.2 | B5.5.3 | B5.5.4 | B5.5.5 | B5.5.6
+- Timing of recognition of lifetime expected credit losses: B5.5.7 | B5.5.8 | B5.5.9 | B5.5.10 | B5.5.11 | B5.5.12 | B5.5.13 | B5.5.14
+- Determining whether credit risk has increased significantly since initial recognition: B5.5.15 | B5.5.16 | B5.5.17 | B5.5.18
+- Rebuttable presumption of more than 30 days past due: B5.5.19 | B5.5.20 | B5.5.21
+- Financial instruments that have low credit risk at the reporting date: B5.5.22 | B5.5.23 | B5.5.24
+- Changes: B5.5.25 | B5.5.26 | B5.5.27
+- Expected credit losses: B5.5.28 | B5.5.29 | B5.5.30 | B5.5.31 | B5.5.32 | B5.5.33 | B5.5.34 | B5.5.35
+- Definition of default: B5.5.36 | B5.5.37
+- Period over which to estimate expected credit losses: B5.5.38 | B5.5.39 | B5.5.40
+- Probability-weighted outcomes: B5.5.41 | B5.5.42 | B5.5.43
+- Time value of money: B5.5.44 | B5.5.45 | B5.5.46 | B5.5.47 | B5.5.48
+- Reasonable and supportable information: B5.5.49 | B5.5.50 | B5.5.51 | B5.5.52 | B5.5.53 | B5.5.54
+- Collateral: B5.5.55
+- Profit or loss: B5.7.1 | B5.7.2 | B5.7.3 | B5.7.4 | B5.7.1A | B5.7.2A
+- Liabilities designated as at fair value through profit or loss: B5.7.5 | B5.7.6 | B5.7.7 | B5.7.8 | B5.7.9 | B5.7.10 | B5.7.11 | B5.7.12
+- Meaning of 'credit risk': B5.7.13 | B5.7.14 | B5.7.15
+- Determining the effects of changes in credit risk: B5.7.16 | B5.7.17 | B5.7.18 | B5.7.19 | B5.7.20
+- Qualifying Hedging Instruments: B6.2.1 | B6.2.2 | B6.2.3
+- Written options: B6.2.4
+- Designation of hedged items: B6.3.7
+- Risk components: B6.3.8 | B6.3.9 | B6.3.10 | B6.3.11 | B6.3.12 | B6.3.13 | B6.3.14 | B6.3.15
+- Components of the notional amount: B6.3.16 | B6.3.17 | B6.3.18 | B6.3.19 | B6.3.20
+- Relationship between components and total cash flows of an item: B6.3.21 | B6.3.22 | B6.3.23 | B6.3.24 | B6.3.25
+- Hedge effectiveness: B6.4.1 | B6.4.2 | B6.4.3
+- Economic relationship between the hedged item and the hedging instrument: B6.4.4 | B6.4.5 | B6.4.6
+- Effects of credit risk: B6.4.7 | B6.4.8
+- Hedge ratio: B6.4.9 | B6.4.10 | B6.4.11
+- Frequency of assessing whether hedge effectiveness requirements are met: B6.4.12
+- How to assess whether hedge effectiveness requirements are met: B6.4.13 | B6.4.14 | B6.4.15 | B6.4.16 | B6.4.17 | B6.4.18 | B6.4.19
+- Accounting for qualifying hedging relationships: B6.5.1 | B6.5.2 | B6.5.3
+- Measuring hedge ineffectiveness: B6.5.4 | B6.5.5 | B6.5.6
+- Rebalancing of hedging relationships and changes to the hedge ratio: B6.5.7 | B6.5.8 | B6.5.9 | B6.5.10 | B6.5.11 | B6.5.12 | B6.5.13 | B6.5.14 | B6.5.15 | B6.5.16 | B6.5.17 | B6.5.18 | B6.5.19 | B6.5.20 | B6.5.21
+- Discontinuation of hedge accounting: B6.5.22 | B6.5.23 | B6.5.24 | B6.5.25 | B6.5.26 | B6.5.27 | B6.5.28
+- Accounting for the time value of options: B6.5.29 | B6.5.30 | B6.5.31 | B6.5.32 | B6.5.33
+- Accounting for the forward element of a forward contract and the foreign currency basis spread of a financial instrument: B6.5.34 | B6.5.35 | B6.5.36 | B6.5.37 | B6.5.38 | B6.5.39
+- Eligibility for hedge accounting and designation of net positions: B6.6.1 | B6.6.2 | B6.6.3 | B6.6.4
+- Applying hedge effectiveness requirements to hedges of a net position: B6.6.5 | B6.6.6
+- Cash flow hedges of a net position: B6.6.7 | B6.6.8 | B6.6.9 | B6.6.10
+- Layer component of a group of items designated as the hedged item: B6.6.11 | B6.6.12
+- Presentation of hedging instrument gains or losses: B6.6.13 | B6.6.14 | B6.6.15 | B6.6.16
+- Financial assets held for trading: B7.2.1
+- Derivatives: BA.1 | BA.2 | BA.3 | BA.4 | BA.5
+- Financial assets and financial liabilities held for trading: BA.6 | BA.7 | BA.8
+
+## 1110 IFRS 10 Consolidated Financial Statements
+- Objective and achieving the objective: 1 | 2 | 3
+- Scope: 한3.1
+- Scope and exemption from consolidation: 4 | 4A | 4B
+- Definition of control and its three elements: 5 | 6 | 7 | 8 | 9
+- Power: 10 | 11 | 12 | 13 | 14 | B9 | B10
+- Returns (variable returns): 15 | 16
+- Link between power and returns : principal and agent: 17 | 18
+- Accounting requirements : consolidation period and uniform accounting policies: 19 | 20 | 21
+- Non-controlling interests: 22 | 23 | 24 | B94
+- Loss of control: 25 | 26 | B97 | B99
+- Definition and typical characteristics of an investment entity: 27 | 28
+- Reassessment of investment entity status and changes in status: 29 | 30
+- Investment entity exception to consolidation: 31 | 32 | 33
+- Appendix A : Defined terms: A
+- Appendix B : Purpose and design of an investee: B5~B8
+- Appendix B : Rights giving power; indicators of more than a passive interest: B9~B21
+- Appendix B : Substantive rights: B22~B25
+- Appendix B : Protective rights and franchises: B26~B33
+- Appendix B : Voting rights and de facto control (including potential voting rights): B34~B50
+- Appendix B : Power when voting rights are not the dominant factor: B51~B54
+- Appendix B : Exposure or rights to variable returns: B55~B57
+- Appendix B : Delegated power (principal versus agent): B58~B72
+- Appendix B : Relationships with other parties (de facto agents): B73~B75
+- Appendix B : Control of specified assets (silos): B76~B79
+- Appendix B : Continuous assessment: B80~B85
+- Appendix B : Elements of investment entity definition (business purpose, exit strategies, returns, fair value): B85A~B85M
+- Appendix B : Typical characteristics of an investment entity: B85N~B85W
+- Appendix B : Consolidation procedures and measurement: B86~B88
+- Appendix B : Potential voting rights allocation, uniform policies, reporting date: B89~B93
+- Appendix B : Attribution and changes of non-controlling interests: B94~B96
+- Appendix B : Accounting for loss of control: B97~B99
+- Appendix B : Accounting for change in investment entity status: B100~B101
+- Appendix C : Effective date and transition: C1~C9
+- Typical characteristics of an investment entity: B85N
+- Consolidation procedures: B86
+- Uniform accounting policies: B87
+- Measurement: B88
+- Application guidance: B1
+- Assessment of control: B2 | B3 | B4
+- Purpose and design of the investee: B5 | B7 | B8
+- Voting rights or similar rights that significantly affect the investee's returns: B54
+- Exposure or rights to variable returns from the investee: B55 | B57
+- Delegated power: B58
+- Exposure to variability in returns from other interests: B72
+- Relationship with other parties: B73 | B75
+- Control of specified assets: B76 | B79
+- Continuous assessment: B80 | B85
+- Determining whether an entity is an investment entity: B85A
+- Purpose of a business: B85B | B85E
+- Exit strategies: B85F | B85H
+- Investment return: B85I | B85J
+- Fair value measurement: B85K | B85M
+- More than one investment: B85O | B85P
+- More than one investor: B85Q | B85S
+- Unrelated investors: B85T | B85U
+- Ownership interests: B85V | B85W
+- Potential voting rights: B89 | B91
+- End of the reporting period: B92 | B93
+- Changes in the proportion of equity held by non-controlling interests: B96
+- Accounting for a change in investment entity status: B100 | B101
+- Example 1: IE1 | IE2 | IE3
+- Conclusion: IE4 | IE5 | IE6 | IE8 | IE11 | IE14 | IE15
+- Example 2: IE7
+- Example 3: IE9 | IE10
+- Example 4: IE12 | IE13
+
+## 1111 IFRS 11 Joint Arrangements
+- Objective and achieving the objective: 1 | 2
+- Scope: 3~한3.1
+- Definition and characteristics of joint arrangements: 4 | 5 | 6
+- Definition and assessment of joint control: 7 | 8 | 9
+- Parties with joint control; reassessment: 10 | 11 | 12 | 13
+- Classification of joint arrangements (joint operation vs joint venture): 14 | 15 | 16
+- Factors in classification and reassessment: 17 | 18 | 19
+- Joint operator's recognition of assets, liabilities, revenues and expenses: 20 | 21 | 21A
+- Acquiring an interest in a joint operation that is a business: 21A·B33A~B33D
+- Transactions with a joint operation; parties without joint control: 22~23·B34~B37
+- Equity method for joint venturers: 24 | 25
+- Accounting in separate financial statements: 26 | 27
+- Form and substance of the contractual arrangement: B2~B4
+- Application guidance on joint control (voting rights, unanimous consent): B5~B11
+- Classification process and separate vehicle structure: B12~B21
+- Assessing legal form of the separate vehicle: B22~B24
+- Assessing terms of the contractual arrangement: B25~B28
+- Assessing other facts and circumstances (output, financing): B29~B33
+- Application guidance : acquiring an interest in a joint operation that is a business: B33A~B33D
+- Appendix A - Defined Terms: A
+- Application guidance: B1
+- Contractual arrangement: B2 | B3 | B4
+- Joint control: B5 | B6 | B7 | B8 | B9 | B10 | B11
+- Types of joint arrangements: B12 | B13 | B14
+- Classification of joint arrangements: B15
+- Joint arrangements not structured through a separate vehicle: B16 | B17 | B18
+- Joint arrangements structured through a separate vehicle: B19 | B20 | B21
+- Legal form of the separate vehicle: B22 | B23 | B24
+- Assessment of the terms of the contractual arrangement: B25 | B26 | B27 | B28
+- Assessment of other facts and circumstances: B29 | B30 | B31 | B32 | B33
+- Accounting for acquisition of an interest in a joint operation: B33A | B33B | B33C | B33D | C14A
+- Accounting for sale or contribution of assets to a joint operation: B34 | B35
+- Accounting for purchase of assets from a joint operation: B36 | B37
+- Examples applying IFRS 11 Joint Arrangements: IE1
+- Example 1 - Construction services: IE2 | IE3 | IE4 | IE5 | IE6
+- Analysis: IE7 | IE8 | IE11 | IE12 | IE13 | IE17 | IE18 | IE19 | IE20 | IE21 | IE22 | IE26 | IE27 | IE28 | IE32 | IE33 | IE42 | IE43 | IE50 | IE51 | IE52 | IE56 | IE57 | IE58 | IE59 | IE60 | IE61 | IE62 | IE70 | IE71 | IE72 | IE73
+- Example 2 - Jointly operated shopping centre: IE9 | IE10
+- Example 3 - Joint manufacture and distribution of a product: IE14 | IE15 | IE16
+- Variation: IE23 | IE24 | IE25
+- Example 4 - Jointly operated bank: IE29 | IE30 | IE31
+- Example 5 - Exploration, development and production activities for oil and gas: IE34 | IE35 | IE36
+- Shareholders' agreement: IE37
+- Joint operating agreement (JOA): IE38 | IE39 | IE40 | IE41
+- Example 6 - Liquefied natural gas arrangement: IE44 | IE45 | IE46 | IE47 | IE48 | IE49
+- Example 7 - Interest in a joint operation in which the activity constitutes a business…: IE53 | IE54 | IE55
+- Example 8 - Know-how contributed to a joint operation in which the activity constitutes a business…: IE63 | IE64 | IE65 | IE66 | IE67 | IE68 | IE69
+- Effective date: C1 | C1A | C1AA | C1AB
+- Transitional provisions: C1B
+- Transition from proportionate consolidation to the equity method for joint ventures: C2 | C3 | C4 | C5 | C6
+- Joint operations : transition from the equity method to accounting for assets and liabilities: C7 | C8 | C9 | C10 | C11
+- Transition provisions for separate financial statements: C12
+- Reference to the 'preceding period': C13A | C13B
+- Reference to IFRS 9: C14
+- Replacement of other Standards: C15
+- Effective date and transition: C13
+
+## 1112 IFRS 12 Disclosure of Interests in Other Entities
+- Objective of the standard: 1
+- Objective (overview of disclosure items): 2
+- Additional information; aggregation and disaggregation: 3 | 4
+- Application: 한4.1
+- Scope: 5 | 5A | 6
+- Significant judgements and assumptions: 7 | 8
+- Examples of significant judgements and assumptions: 9
+- Investment entity status: 9B | 9A
+- Interests in subsidiaries : objective; different reporting dates: 10 | 11
+- Subsidiaries with material non-controlling interests: 12
+- Nature and extent of significant restrictions: 13
+- Nature of risks of consolidated structured entities: 14 | 15 | 16 | 17
+- Consequences of changes in ownership interest and loss of control: 18
+- Disclosure of gain or loss on loss of control: 19
+- Interests in unconsolidated subsidiaries (investment entities): 19G | 19F | 19E | 19D | 19C | 19B | 19A
+- Interests in joint arrangements and associates : objective: 20
+- Nature, extent and financial effects of interests in joint arrangements and associates: 21 | 21A | 22
+- Risks relating to interests in joint ventures and associates: 23
+- Interests in unconsolidated structured entities : objective and scope: 24 | 25 | 25A
+- Nature of interests in unconsolidated structured entities: 26 | 27 | 28
+- Nature of risks of unconsolidated structured entities: 29 | 30 | 31
+- Appendix A - Defined Terms: A
+- Appendix B : Summarised financial information: B10~B16
+- Application guidance: B1
+- Aggregation: B2 | B3 | B4 | B5 | B6
+- Interests in other entities: B7 | B8 | B9
+- Summarised financial information of subsidiaries, joint ventures and associates: B10 | B11 | B12 | B13 | B14 | B15 | B16 | B17
+- Arrangements for joint ventures: B18 | B19 | B20
+- Structured entities: B21 | B22 | B23 | B24
+- Nature of risks associated with interests in unconsolidated structured entities: B25 | B26
+- Effective date and transition: C1 | C2 | C1A | C1B | C1C | C1D | C2A | C2B
+- Reference to IFRS 9: C7
+
+## 1113 IFRS 13 Fair Value Measurement
+- Objective: 1 | 2 | 3 | 4
+- Scope: 5 | 6 | 7 | 8
+- Definition of fair value: 9 | 10
+- The asset or liability: 11 | 12 | 13 | 14
+- The transaction : principal market and most advantageous market: 15 | 16 | 17 | 18 | 19 | 20 | 21
+- Market participants: 22 | 23
+- The price : transaction costs and transport costs: 24 | 25 | 26
+- Non-financial assets : highest and best use: 27 | 28 | 29 | 30
+- Non-financial assets : valuation premise: 31 | 32 | 33
+- Liabilities and own equity instruments : general principles: 34 | 35 | 36
+- Liabilities and equity instruments held by another party as assets: 37 | 38 | 39
+- Liabilities and equity instruments not held by another party as assets: 40 | 41
+- Non-performance risk: 42 | 43 | 44
+- Restrictions on transfer; demand feature: 45 | 46 | 47
+- Exception for portfolios of financial assets and liabilities with offsetting risks: 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56
+- Fair value at initial recognition: 57 | 58 | 59 | 60 | B4
+- Valuation techniques: 61 | 62 | 63 | 64 | 65 | 66
+- Inputs : general principles; bid and ask prices: 67 | 68 | 69 | 70 | 71
+- Fair value hierarchy : overview: 72 | 73 | 74 | 75
+- Level 1 inputs: 76 | 77 | 78 | 79 | 80
+- Level 2 inputs: 81 | 82 | 83 | 84 | 85 | B35
+- Level 3 inputs: 86 | 87 | 88 | 89 | 90 | B36
+- Disclosure : objectives and disclosure by class: 91 | 92 | 93
+- Disclosure : determining classes, transfer policy, tabular format: 94 | 95 | 96 | 97 | 98 | 99
+- Application: 한5.1
+- Fair value measurement approach (application guidance): B2
+- Valuation techniques : three approaches (application guidance): B5~B11
+- Present value techniques (application guidance): B12~B30
+- Examples of observable markets (application guidance): B34
+- Fair value when volume or level of activity has significantly decreased (application guidance): B37~B47
+- Effective date and transition: C1~C6
+- Application guidance: B1
+- Valuation premise for non-financial assets: B3
+- Market approach: B5 | B6 | B7
+- Cost approach: B8 | B9
+- Income approach: B10 | B11
+- Present value techniques: B12
+- Elements of a present value measurement: B13
+- General principles: B14
+- Risks and Uncertainties: B15 | B16 | B17
+- Discount rate adjustment technique: B18 | B19 | B20 | B21 | B22
+- Expected present value technique: B23 | B24 | B25 | B26 | B27 | B28 | B29 | B30
+- Liabilities and own equity instruments not held by other parties as assets…: B31 | B32 | B33
+- Fair value when the volume or level of activity for an asset or liability has significantly decreased: B37 | B38 | B39 | B40 | B41 | B42 | IE48
+- Identifying transactions that are not orderly: B43 | B44
+- Use of prices provided by third parties: B45 | B46 | B47
+- Example 3 : Research and development project: IE9
+- Example 8 : Restrictions on the sale of an equity instrument: IE28
+- Example 9 : Restrictions on the use of an asset: IE29
+- Untitled: IE34 | IE65
+- Example 15 : Assets measured at fair value: IE60
+- Example 19 : Sensitivity to changes in significant unobservable inputs…: IE66
+- Examples applying IFRS 13 Fair Value Measurement: IE1
+- Highest and best use and valuation premise: IE2
+- Example 1 : Group of assets: IE3 | IE4 | IE5 | IE6
+- Example 2 : Land: IE7 | IE8
+- Use of multiple valuation techniques: IE10
+- Example 4 : Machinery held for use: IE11 | IE12 | IE13 | IE14
+- Example 5 : Software asset: IE15 | IE16 | IE17
+- Principal (or most advantageous) market: IE18
+- Example 6 : Principal (or most advantageous) market for Level 1: IE19 | IE20 | IE21 | IE22
+- Transaction price and fair value at initial recognition: IE23
+- Example 7 : Interest rate swap at initial recognition: IE24 | IE25 | IE26
+- Restricted assets: IE27
+- Measurement of liabilities: IE30 | IE31 | IE32 | IE33
+- Example 11 : Decommissioning liability: IE35 | IE36 | IE37 | IE38 | IE39
+- Example 12 : Debt obligation (quoted price): IE40 | IE41 | IE42
+- Example 13 : Debt obligation (present value technique): IE43 | IE44 | IE45 | IE46 | IE47
+- Example 14 : Volume or level of activity for an asset has significantly decreased…: IE49 | IE50 | IE51 | IE52 | IE53 | IE54 | IE55 | IE56 | IE57 | IE58
+- Fair value disclosures: IE59
+- Example 16 : Reconciliation of fair value measurements categorised within Level 3 of the fair value hierarchy: IE61
+- Example 16 : Fair value measurements categorised within Level 3 of the fair value hierarchy…: IE62
+- Example 17 : Valuation techniques and inputs: IE63
+- Net asset value(3) : Not applicable / Not applicable: IE64
+
+## 1114 IFRS 14 Regulatory Deferral Accounts
+- Objective of the standard: 1
+- Requirements to meet the objective: 2
+- Retaining previous accounting; exceptions and exemptions: 3 | 4
+- Application: 한5.1
+- Scope (conditions for optional application): 5 | 6
+- Limits of scope; full application: 7 | 8
+- Temporary exemption from IAS 8 paragraph 11: 9 | 10
+- Continuing existing accounting policies; consistent application: 11 | 12
+- Changes in accounting policies: 13 | 14 | 15
+- Interaction with other Standards: 16 | 17
+- Change in presentation (separate recognition and presentation): 18 | 19
+- Classification of regulatory deferral account balances (separate line items; no current/non-current split): 20 | 21
+- Classification of movements in regulatory deferral account balances (OCI or profit or loss): 22 | 23
+- Presentation with deferred tax: 24
+- Presentation with held for sale and discontinued operations: 25
+- Additional presentation of earnings per share: 26
+- Disclosure objective and considerations: 27 | 28 | 29
+- Description of rate-regulated activities: 30 | 31
+- Description of recognised amounts (basis, reconciliation): 32 | 33
+- Disclosure of Rate-Regulation Effects on Income Taxes: 34
+- Equity Disclosures and Irrecoverable/Non-Refundable Amount Disclosures: 35 | 36
+- Appendix A - Defined Terms: A
+- Appendix B Application Guidance – Presentation and Disclosure of Income Taxes and EPS: B9~B14
+- Rate-regulated activities: B1 | B2
+- Retaining existing accounting policies: B3 | B4 | B5 | B6
+- Applicability of other Standards: B7
+- Application of IAS 10 Events after the Reporting Period: B8
+- Application of IAS 12 Income Taxes: B9 | B10 | B11 | B12
+- Application of IAS 33 Earnings per Share: B13 | B14
+- Application of IAS 36 Impairment of Assets: B15 | B16
+- Application of IFRS 3 Business Combinations: B17 | B18
+- Application of IFRS 5 Non-current Assets Held for Sale and Discontinued Operations: B19 | B20 | B21 | B22
+- IFRS 10 Consolidated Financial Statements and IAS 28 Investments in Associates and…: B23 | B24
+- Application of IFRS 12 Disclosure of Interests in Other Entities: B25 | B26 | B27 | B28
+- Example 1 - Presentation of financial statements: IE1 | IE2
+- Example 2 - Discontinued operations and tax: IE3 | IE4 | IE5
+- Effective date: C1
+
+## 1115 IFRS 15 Revenue from Contracts with Customers
+- Objective and Core Principle: 1 | 2 | 3 | 4
+- Application: 한4.1
+- Scope: 5 | 6 | 7 | 8
+- Step 1 : Identify the Contract: 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16
+- Combination of Contracts: 17
+- Contract Modifications: 18 | 19 | 20 | 21 | IE18
+- Step 2 : Identify Performance Obligations: 22 | 23 | 24 | 25
+- Distinct Goods or Services: 26 | 27 | 28 | 29 | 30
+- Step 5 : Satisfaction of performance obligations (transfer of control): 31 | 32 | 33 | 34
+- Performance Obligations Satisfied Over Time: 35 | 36 | 37 | B2 | IE66
+- Performance Obligations Satisfied at a Point in Time: 38
+- Measuring Progress toward Satisfaction of a Performance Obligation: 39 | 40 | 41 | 42 | 43 | 44 | 45 | IE91
+- Step 3 : Determine the transaction price: 46 | 47 | 48 | 49
+- Estimating Variable Consideration: 50 | 51 | 52 | 53 | 54
+- Refund Liabilities: 55
+- Constraining Estimates of Variable Consideration: 56 | 57 | 58 | IE109
+- Reassessment of variable consideration: 59
+- Significant Financing Component: 60 | 61 | 62 | 63 | 64 | 65
+- Non-cash Consideration: 66 | 67 | 68 | 69 | IE155
+- Consideration Payable to a Customer: 70 | 71 | 72 | IE159
+- Step 4 : Allocate the transaction price based on stand-alone selling prices: 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80
+- Allocation of a Discount: 81 | 82 | 83
+- Allocation of Variable Consideration: 84 | 85 | 86
+- Changes in the Transaction Price: 87 | 88 | 89 | 90
+- Incremental Costs of Obtaining a Contract: 91 | 92 | 93 | 94 | IE193
+- Costs to Fulfil a Contract: 95 | 96 | 97 | 98 | IE194 | IE195 | IE196
+- Amortisation and Impairment of Contract Cost Assets: 99 | 100 | 101 | 102 | 103 | 104
+- Presentation : Contract Assets, Contract Liabilities and Receivables: 105 | 106 | 107 | 108 | 109
+- Disclosure: 110 | 111 | 112 | 113 | 114 | 115 | 116 | 117 | 118 | 119 | 120 | 121 | 122 | 123 | 124 | 125 | 126 | 127 | 128 | 129 | IE209
+- Additional Disclosures for Contracts Using Cost-based Input Method (Korea-specific): 한129.1~한129.5
+- [Appendix B] Sales with a Right of Return: B20~B27
+- [Appendix B] Warranties: B28~B33
+- [Appendix B] Principal versus Agent: B34~B38
+- [Appendix B] Customer Options for Additional Goods or Services: B39~B43
+- [Appendix B] Licensing: B52~B62
+- [Appendix B] Sales-based and Usage-based Royalties: B63~B63B
+- [Appendix B] Repurchase Agreements, Consignment and Bill-and-Hold Arrangements: B64~B82
+- Application guidance: B1 | B53 | B54 | B55 | B56
+- Customer simultaneously receives and consumes the benefits of the entity's performance: B3 | B4
+- Assets controlled by the customer as the asset is created or enhanced: B5
+- Entity's performance does not create an asset with an alternative use: B6 | B7 | B8
+- Right to payment for performance completed to date: B9 | B10 | B11 | B12 | B13
+- Methods for measuring progress towards complete satisfaction of a performance obligation: B14
+- Output method: B15 | B16 | B17
+- Input methods: B18 | B19
+- Sales with a right of return: B20 | B21 | B22 | B23 | B24 | B25 | B26 | B27
+- Guarantees: B28 | B29 | B30 | B31 | B32 | B33 | IE222
+- Principal versus agent considerations: B34 | B34A | B35 | B35A | B35B | B36 | B37 | B37A | B38 | IE230
+- Customer options for additional goods or services: B39 | B40 | B41 | B42 | B43 | IE249
+- Customers' unexercised rights: B44 | B45 | B46 | B47
+- Non-refundable upfront fees (and some related costs): B48 | B49 | B50 | B51
+- Licensing: B52 | IE275
+- Criteria for licences that provide a right to access: B58
+- Determining the nature of an entity's promise: B59 | B59A | B60 | B61 | B62
+- Sales-based or usage-based royalties: B63 | B63A | B63B
+- Repurchase agreements: B64 | B65 | IE314
+- Forward or call option: B66 | B67 | B68 | B69
+- Put options: B70 | B71 | B72 | B73 | B74 | B75 | B76
+- Consignment arrangements: B77 | B78
+- Bill-and-hold arrangements: B79 | B80 | B81 | B82 | IE322
+- Customer acceptance: B83 | B84 | B85 | B86
+- Disaggregation of revenue: B87 | B88 | B89
+- Examples applying IFRS 15 Revenue from Contracts with Customers: IE1 | IE61 | IE65
+- Identifying the contract: IE2
+- Example 1 : Collectability of the consideration: IE3 | IE4 | IE5 | IE6
+- Example 2 : Consideration is not the stated price - implicit price concession: IE7 | IE8 | IE9
+- Example 3 : Implicit price concession: IE10 | IE11 | IE12 | IE13
+- Example 4 : Reassessment of the criteria for identifying a contract: IE14 | IE15 | IE16 | IE17
+- Example 5 : Contract modification - goods: IE19
+- Case A : Price of additional products reflects the stand-alone selling price: IE20 | IE21
+- Case B : Price of additional products does not reflect the stand-alone selling price: IE22 | IE23 | IE24
+- Example 6 : Change in the transaction price after a contract modification: IE25 | IE26 | IE27 | IE28 | IE29 | IE30 | IE31 | IE32
+- Example 7 : Contract modification - services: IE33 | IE34 | IE35 | IE36
+- Example 8 : Cumulative catch-up adjustment to revenue as a result of the modification: IE37 | IE38 | IE39 | IE40 | IE41
+- Example 9 : Unapproved change in scope and price: IE42 | IE43
+- Identifying performance obligations: IE44 | IE290 | IE291
+- Case A : Significant integration service: IE45 | IE46 | IE47 | IE48
+- Case B : Significant integration service: IE48A | IE48C
+- Illustrative examples and implementation guidance: IE48B | IE58B | IE58C | IE58H | IE58I | IE58J | IE232A | IE232B | IE232C | IE237A | IE237B | IE238B | IE238C | IE238D | IE238E | IE238F | IE242A | IE242B | IE242C | IE247A | IE247B | IE248B | IE248C | IE248D | IE248E | IE279A | IE286A
+- Case A : Distinct goods or services: IE49 | IE50 | IE51 | IE52 | IE53
+- Case B : Significant customisation: IE54 | IE55 | IE56 | IE57 | IE58
+- Case C : Promise is separately identifiable (installation): IE58A | IE58D
+- Case D : Promise is separately identifiable (contractual restrictions): IE58E | IE58F
+- Case E : Promise is separately identifiable (consumables): IE58G | IE58K
+- Example 12 : Explicit and implicit promises in a contract: IE59
+- Case A : Explicitly promised services: IE60 | IE61A
+- Case B : Implicitly promised services: IE62 | IE63
+- Case C : The service is not a promised service: IE64 | IE65A
+- Example 13 : Customer simultaneously receives and consumes the benefits: IE67 | IE68
+- Example 14 : Alternative use and right to payment assessment: IE69 | IE70 | IE71 | IE72
+- Example 15 : Asset has no alternative use to the entity: IE73 | IE74 | IE75 | IE76
+- Example 16 : Enforceable right to payment for performance completed to date: IE77 | IE78 | IE79 | IE80
+- Example 17 : Whether a performance obligation is satisfied at a point in time or over time: IE81
+- Case A : The entity has an enforceable right to payment for performance completed to date…: IE82 | IE83
+- Case B : The entity has an enforceable right to payment for performance completed to date…: IE84 | IE85 | IE86 | IE87 | IE88
+- Case C : The entity has an enforceable right to payment for performance completed to date…: IE89 | IE90
+- Example 18 : Measuring progress when goods or services are made available: IE92 | IE93 | IE94
+- Example 19 : Uninstalled materials: IE95 | IE96 | IE97 | IE98 | IE99 | IE100
+- Variable consideration: IE101
+- Example 20 : Penalty gives rise to variable consideration: IE102 | IE103 | IE104
+- Example 21 : Estimating variable consideration: IE105 | IE106 | IE107 | IE108
+- Example 22 : Right of return: IE110 | IE111 | IE112 | IE113 | IE114 | IE115
+- Example 23 : Price concessions: IE116 | IE117
+- Case A : Estimate of variable consideration is not constrained: IE118 | IE119 | IE120
+- Case B : Estimate of variable consideration is constrained: IE121 | IE122 | IE123
+- Example 24 : Volume discount incentive: IE124 | IE125 | IE126 | IE127 | IE128
+- Example 25 : Management fees subject to the constraint: IE129 | IE130 | IE131 | IE132 | IE133
+- Significant financing component in the contract: IE134
+- Example 26 : Significant Financing Component and Right of Return: IE135 | IE136 | IE137 | IE138 | IE139 | IE140
+- Example 27 : Withheld payments on a long-term contract: IE141 | IE142
+- Example 28 : Determining the discount rate: IE143
+- Case A : Contract discount rate reflects the rate in a separate financing transaction: IE144 | IE145
+- Case B : Contract discount rate does not reflect the rate in a separate financing transaction: IE146 | IE147
+- Example 29 : Advance payment and assessment of the discount rate: IE148 | IE149 | IE150 | IE151
+- Example 30 : Advance payment: IE152 | IE153 | IE154
+- Example 31 : Right to non-cash consideration: IE156 | IE157 | IE158
+- Example 32 : Consideration payable to a customer: IE160 | IE161 | IE162
+- Allocation of the transaction price to performance obligations: IE163
+- Example 33 : Allocation methodology: IE164 | IE165 | IE166
+- Example 34 : Allocation of a discount: IE167 | IE168
+- Case A : Allocating a Discount to One or More Performance Obligations: IE169 | IE170 | IE171 | IE172
+- Case B : Residual Approach Is Appropriate: IE173 | IE174 | IE175 | IE176
+- Case C : Residual Approach Is Inappropriate: IE177
+- Example 35 : Allocation of variable consideration: IE178
+- Case A : Variable consideration allocated entirely to one performance obligation: IE179 | IE180 | IE181 | IE182
+- Case B : Variable consideration allocated on the basis of stand-alone selling prices: IE183 | IE184 | IE185 | IE186 | IE187
+- Contract costs: IE188
+- Example 36 : Incremental costs of obtaining a contract: IE189 | IE190 | IE191
+- Example 37 : Costs that give rise to an asset: IE192
+- Presentation: IE197
+- Case A : Cancellable contract: IE198
+- Case B : Non-cancellable contract: IE199 | IE200
+- Example 39 : Contract asset recognised for the entity's performance: IE201 | IE202 | IE203 | IE204
+- Example 40 : Receivable recognised for the entity's performance: IE205 | IE206 | IE207 | IE208
+- Example 41 : Disaggregation of revenue - quantitative disclosure: IE210 | IE211
+- Example 42 : Disclosure of the transaction price allocated to the remaining performance obligations: IE212
+- Contract A: IE213 | IE214
+- Contract B: IE215 | IE216
+- Contract C: IE217 | IE218 | IE219
+- Example 43 : Disclosure of the transaction price allocated to the remaining performance obligations - qualitative disclosure: IE220 | IE221
+- Example 44 : Warranties: IE223 | IE224 | IE225 | IE226 | IE227 | IE228 | IE229
+- Example 45 : Arranging for the provision of goods or services (entity is an agent): IE231 | IE232 | IE233
+- Example 46 : Promise to provide goods or services (entity is a principal): IE234 | IE235 | IE236 | IE237 | IE238
+- Example 46A : Promise to provide goods or services (entity is a principal): IE238A | IE238G
+- Example 47 : Promise to provide goods or services (entity is a principal): IE239 | IE240 | IE241 | IE242 | IE243
+- Example 48 : Arranging for the provision of goods or services (entity is an agent): IE244 | IE245 | IE246 | IE247 | IE248
+- Example 48A : Entity is a principal and an agent in the same contract: IE248A | IE248F
+- Example 49 : Option that provides the customer with a material right (discount voucher): IE250 | IE251 | IE252 | IE253
+- Example 50 : Option that does not provide the customer with a material right (additional goods or…: IE254 | IE255 | IE256
+- Example 51 : Option that provides the customer with a material right (renewal option): IE257 | IE258 | IE259 | IE260 | IE261 | IE262 | IE263 | IE264 | IE265 | IE266
+- Example 52 : Customer loyalty programme: IE267 | IE268 | IE269 | IE270
+- Non-refundable upfront fees: IE271
+- Example 53 : Non-refundable upfront fees: IE272 | IE273 | IE274
+- Example 54 : Right to use intellectual property: IE276 | IE277
+- Example 55 : Licence of intellectual property: IE278 | IE279 | IE280
+- Example 56 : Identifying a distinct licence: IE281
+- Case A : The licence is not distinct: IE282 | IE283 | IE284
+- Case B : The licence is distinct: IE285 | IE286 | IE287 | IE288
+- Example 57 : Franchise rights: IE289
+- Allocate the transaction price: IE292 | IE293
+- Application guidance : licensing: IE294 | IE295 | IE296
+- Example 58 : Access to intellectual property: IE297 | IE298 | IE299 | IE300 | IE301 | IE302
+- Example 59 : Right to use intellectual property: IE303 | IE304 | IE305 | IE306
+- Example 60 : Sales-based royalty for a licence of intellectual property: IE307 | IE308
+- Example 61 : Access to intellectual property: IE309 | IE310 | IE311 | IE312 | IE313
+- Example 62 : Repurchase agreements: IE315
+- Case A : Call option (financing): IE316 | IE317 | IE318
+- Case B : Put option (lease): IE319 | IE320 | IE321
+- Example 63 : Bill-and-hold arrangement: IE323 | IE324 | IE325 | IE326 | IE327
+- Effective date: C1 | 한C1.1 | C1A | C1B | C1C
+- Transition requirements: C2 | C3 | C4 | C5 | C6 | C7 | C8 | C7A | C8A
+- Reference to IFRS 9: C9
+- Superseding of other Standards: C10
+- Deleted: B57
+
+## 1116 IFRS 16 Leases
+- Objective: 1 | 2
+- Application: 한2.1
+- Scope: 3 | 4
+- Recognition Exemptions (Short-term and Low-value Leases): 5 | 6 | 7 | 8
+- Identifying a Lease: 9 | 10 | 11
+- Assessing the Right to Control the Use of an Asset: B9
+- Separating Lease Components (Lessee): 12 | 13 | 14 | 15 | 16
+- Separating Lease Components (Lessor): 17
+- Determining the Lease Term: 18 | 19 | 20 | 21
+- Lessee Recognition: 22
+- Initial Measurement of the Right-of-Use Asset: 23 | 24 | 25
+- Initial Measurement of the Lease Liability: 26 | 27 | 28
+- Subsequent Measurement of the Right-of-Use Asset (Cost Model): 29 | 30 | 31 | 32 | 33
+- Other Measurement Models for Right-of-Use Assets: 34 | 35
+- Subsequent Measurement of the Lease Liability: 36 | 37 | 38
+- Reassessment of the Lease Liability: 39 | 40 | 41 | 42 | 43
+- Lease Modifications (Lessee): 44 | 45 | 46 | 46B | 46A
+- Lessee Presentation: 47 | 48 | 49 | 50
+- Lessee Disclosures: 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 60A
+- Lease Classification (Lessor): 61 | 62 | 63 | 64 | 65 | 66
+- Finance Lease Recognition and Initial Measurement (Lessor): 67 | 68 | 69 | 70
+- Manufacturer or Dealer Lessors: 71 | 72 | 73 | 74
+- Subsequent Measurement of Finance Leases (Lessor): 75 | 76 | 77 | 78
+- Finance Lease Modifications (Lessor): 79 | 80
+- Operating Leases : Recognition, Measurement and Presentation (Lessor): 81 | 82 | 83 | 84 | 85 | 86 | 87 | 88
+- Lessor Disclosures: 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97
+- Sale and Leaseback : Assessing Whether a Sale Has Occurred: 98 | 99
+- Sale and Leaseback : Transfer Is a Sale: 100 | 101 | 102 | 102A
+- Sale and Leaseback : Transfer Is Not a Sale: 103
+- Temporary Exceptions for Interest Rate Benchmark Reform: 104 | 105 | 106
+- Portfolio application: B1
+- Combination of Contracts: B2
+- Recognition exemption : leases of low-value underlying assets: B3 | B4 | B5 | B6 | B7 | B8
+- Identifying a lease: B10 | B11 | B12 | IE2
+- Identified asset: B13
+- Substantive substitution rights: B14 | B15 | B16 | B17 | B18 | B19
+- Part of an asset: B20
+- Right to obtain the economic benefits from use: B21 | B22 | B23
+- Right to direct the use: B24
+- Manner and purpose of using the asset: B25 | B26 | B27
+- Decisions made before and during the period of use: B28 | B29
+- Protective rights: B30 | B31
+- Separating the components of a contract: B32 | B33
+- Lease term: B34 | B35 | B36 | B37 | B38 | B39 | B40 | B41
+- In-substance fixed lease payments: B42
+- Lessee's costs relating to construction or design of the underlying asset: B43 | B44
+- Legal title to the underlying asset: B45 | B46 | B47
+- Lessee disclosures: B48 | B49 | B50 | B51 | B52 | IE9 | IE10
+- Lessor classification of leases: B53 | B54 | B55 | B56 | B57
+- Sublease classification: B58
+- Leases of low-value assets and portfolio application: IE3
+- Allocating consideration to the components of a contract: IE4
+- Lessee measurement: IE5
+- Variable lease payments: IE6
+- Lease modifications: IE7
+- Sublease: IE8
+- Examples applying IFRS 16 Leases: IE1
+- Sale and leaseback transactions: IE11 | IE12
+- Effective date: C1 | C1A | C1B | C1C | C1D
+- Transition requirements: C2
+- Definition of a lease: C3 | C4
+- Lessee: C5 | C6 | C7
+- Leases previously classified as operating leases: C8 | C9 | C10
+- Leases previously classified as finance leases: C11
+- Disclosure: C12 | C13
+- Lessor: C14 | C15
+- Sale and leaseback transactions before the date of initial application: C16 | C17 | C18
+- Amounts previously recognised from the perspective of the business combination: C19
+- Reference to IFRS 9: C20
+- Covid-19-related rent concessions for lessees: C20A | C20B | C20BA | C20BB | C20BC
+- Interest rate benchmark reform - Phase 2: C20C | C20D
+- Lease liability arising from a sale and leaseback: C20E
+- Superseding of other Standards: C21
+
+## 1117 IFRS 17 Insurance Contracts
+- Objective: 1 | 2
+- Application: 한3.1
+- Scope: 3 | 4 | 5 | 6 | 7 | 8 | 8A
+- Combination of Insurance Contracts: 9
+- Separating Components from an Insurance Contract: 10 | 11 | 12 | 13 | IE42
+- Identifying Portfolios of Insurance Contracts: 14
+- Level of aggregation of insurance contracts: 15
+- Level of Aggregation (Groups of Insurance Contracts): 16 | 17 | 18 | 19 | 20 | 21 | 22
+- Applying Measurement to Groups of Contracts: 23 | 24
+- Timing of Recognition: 25 | 26
+- Groups of contracts recognised in the period and discount rates: 28
+- Insurance Acquisition Cash Flows: 28E | 28D | 28C | 28B | 28A | 28F | B35A | B35B | B35C | B35D
+- Measurement Overview and General Principles: 29 | 30 | 31
+- Initial Measurement (General Model): 32
+- Estimates of Future Cash Flows: 33 | 35
+- Contract Boundary: 34
+- Discount rate: 36 | B72 | B73 | B74 | B75 | B76 | B77 | B78 | B79 | B80 | B81 | B82 | B83 | B84 | B85
+- Risk Adjustment for Non-financial Risk: 37 | B86 | B87 | B88 | B89 | B90 | B91 | B92
+- Initial Measurement of the Contractual Service Margin (CSM): 38 | 39
+- Subsequent Measurement : Components of the Carrying Amount: 40
+- Profit or Loss Recognition of Changes in Liability for Remaining Coverage and Incurred Claims: 41 | 42
+- Subsequent Measurement of the CSM (No Direct Participation Features): 43 | 44
+- Subsequent Measurement of the CSM (Direct Participation Features/Variable Fee Approach): 45
+- Contractual service margin (paragraphs B96–B119B): 46
+- Onerous Contracts and Loss Component: 47 | 48 | 49
+- Subsequent Allocation and Reversal of the Loss Component: 50 | 51 | 52
+- Premium Allocation Approach (PAA) Eligibility Criteria: 53 | 54
+- PAA : Measuring the Liability for Remaining Coverage: 55 | 56
+- PAA : Onerous Contract Assessment and Liability for Incurred Claims: 57 | 58 | 59
+- Reinsurance Contracts Held : Level of Aggregation and Recognition: 60 | 61 | 62 | 62A
+- Reinsurance Contracts Held : Measurement and Net Cost or Net Gain: 63 | 64 | 65 | 65A
+- Reinsurance Contracts Held : Subsequent CSM Measurement and Loss-recovery Component: 66 | 66A | 66B
+- Reinsurance Contracts Held : Non-performance Risk, No Loss Recognition, PAA: 67 | 68 | 69 | 70 | 70A
+- Investment Contracts with Discretionary Participation Features: 71
+- Modification of Insurance Contracts: 72 | 73
+- Derecognition of Insurance Contracts: 74 | 75 | 76 | 77
+- Statement of Financial Position Presentation: 78 | 79
+- Statement of Financial Performance : Recognition and Disaggregation: 80 | 81 | 82
+- Insurance Service Result : Insurance Revenue and Insurance Service Expenses: 83 | 84 | 85 | 86
+- Insurance Finance Income or Expenses: 87 | 87A | 88 | 89 | B128 | B129 | B130 | B131 | B132 | B133 | B134 | B135 | B136 | C18 | C19A
+- OCI Presentation and Foreign Exchange Differences: 90 | 91 | 92
+- Disclosure Objective and Level of Aggregation: 93 | 94 | 95 | 96
+- Recognised Amounts : Reconciliation Disclosures: 97 | 98 | 99 | 100 | 101 | 102 | 103 | 104 | 105 | 105A | 105B
+- Recognised Amounts : Insurance Revenue Analysis, New Business Effects, Expected CSM Recognition: 106 | 107 | 108 | 109 | 109A
+- Disclosures on Insurance Finance Income or Expenses, Underlying Items and Transition Amounts: 110 | 111 | 112 | 113 | 114 | 115 | 116
+- Disclosure of Significant Judgements: 117 | 118 | 119 | 120
+- Significant judgements in applying this Standard: 한117.1
+- Nature and Extent of Risks : Risk Management and Concentrations: 121 | 122 | 123 | 124 | 125 | 126 | 127
+- Nature and Extent of Risks : Sensitivity, Claims Development, Credit and Liquidity Risk: 128 | 129 | 130 | 131 | 132
+- [Appendix B] Guidance on the Definition of an Insurance Contract: B2~B30
+- Application guidance: B1
+- Definition of an insurance contract (Appendix A): B2
+- Uncertain future event: B3 | B4 | B5
+- Distributions of non-cash assets: B6
+- Distinguishing insurance risk from other risks: B7 | B8 | B9 | B10 | B11 | B12 | B13 | B14 | B15 | B16
+- Significant insurance risk: B17 | B18 | B19 | B20 | B21 | B22 | B23
+- Changes in the level of insurance risk: B24 | B25
+- Examples of insurance contracts: B26 | B27 | B28 | B29 | B30
+- Investment component: B31 | B32
+- Promises to transfer distinct goods or services other than insurance contract services: B33 | B34 | B35
+- Estimating future cash flows: B36
+- Reasonable and supportable information available without undue cost or effort…: B37 | B38 | B39 | B40 | B41
+- Market variables and non-market variables: B42 | B43
+- Market variables: B44 | B45 | B46 | B47 | B48
+- Non-market variables: B49 | B50 | B51 | B52 | B53
+- Use of current estimates: B54 | B55 | B56 | B57 | B58 | B59 | B60
+- Cash flows within the contract boundary: B61 | B62 | B63 | B64 | B65 | B66 | B66A
+- Cash flows that affect or are affected by cash flows to policyholders of other contracts…: B67 | B68 | B69 | B70 | B71
+- Initial recognition of transfers of insurance contracts and business combinations: B93 | B95A | B95B | B95C | B95D
+- Measurement: B94 | B95
+- Insurance acquisition cash flows assets: B95E | B95F | C24A | C24B
+- Changes in the carrying amount of the contractual service margin for insurance contracts without direct participation features: B96 | B97 | B98 | B99 | B100
+- Changes in the carrying amount of the contractual service margin for insurance contracts with direct participation features: B101 | B102 | B103 | B104 | B105 | B106 | B107 | B108 | B109 | B110 | B111 | B112 | B113 | B114
+- Risk mitigation: B115 | B116 | B117 | B117A | B118
+- Recognition of the contractual service margin in profit or loss: B119 | B119A | B119B
+- Reinsurance contracts held : recognition of recovery of losses on underlying insurance contracts: B119C | B119D | B119E | B119F
+- Insurance revenue: B120 | B121 | B122 | B123 | B123A | B124 | B125 | B126 | B127
+- Effect of accounting estimates in interim financial statements: B137
+- Introduction: IE1 | IE3A
+- Example 1 : Initial measurement: IE4
+- Example 2 : Subsequent measurement: IE12 | IE13
+- Example 3 : Statement of profit or loss presentation: IE29 | IE30
+- Assumptions: IE43 | IE51 | IE100 | IE5 | IE6 | IE7 | IE8 | IE9 | IE14 | IE15 | IE18 | IE31 | IE32 | IE44 | IE45 | IE46 | IE47 | IE52 | IE57 | IE58 | IE59 | IE60 | IE61 | IE62 | IE63 | IE64 | IE74 | IE75 | IE76 | IE82 | IE83 | IE84 | IE85 | IE86 | IE87 | IE88 | IE89 | IE90 | IE101 | IE102 | IE103 | IE104 | IE105 | IE106 | IE114 | IE115 | IE116 | IE117 | IE118 | IE119 | IE125 | IE126 | IE127 | IE132 | IE133 | IE134 | IE135 | IE136 | IE138B | IE138J | IE140 | IE141 | IE142 | IE143 | IE144 | IE147 | IE148 | IE149 | IE150 | IE154 | IE155 | IE156 | IE157 | IE158 | IE174 | IE175 | IE176 | IE177 | IE178 | IE179 | IE180 | IE181 | IE187 | IE188 | IE193 | IE194 | IE195 | IE196 | IE197
+- Example 6 : Additional features of the contractual service margin: IE56
+- Example 7 : Insurance acquisition cash flows: IE72 | IE73
+- Example 8 : Reversal of loss on a group of onerous insurance contracts: IE81
+- Example 9 : Measurement on initial recognition of a group of insurance contracts with direct participation features and…: IE99
+- Example 10 : Initial measurement of a group of insurance contracts using the premium allocation approach…: IE113
+- Example 11 : Initial measurement of a group of reinsurance contracts held: IE124
+- Examples 12A and 12B : Subsequent measurement of a group of reinsurance contracts held: IE130 | IE131
+- Example 12C : Reinsurance contracts held providing coverage for a group of insurance contracts issued (including onerous contracts)…: IE138A
+- Example 13 : Initial measurement of insurance contracts acquired in a transfer from another entity…: IE139
+- Example 14 : Initial measurement of insurance contracts acquired in a business combination: IE146
+- Example 15 : Systematic allocation of total expected insurance finance income or expenses: IE152 | IE153
+- Example 16 : Finance income or expenses from underlying items held and…: IE173
+- Example 17 : Measurement of a group of insurance contracts without direct participation features applying the modified retrospective approach: IE186
+- Example 18 : Measurement of a group of insurance contracts with direct participation features applying the modified retrospective approach: IE192
+- Examples applying IFRS 17 Insurance Contracts: IE2 | IE3
+- Analysis: IE10 | IE16 | IE17 | IE19 | IE20 | IE21 | IE22 | IE23 | IE33 | IE34 | IE35 | IE36 | IE38 | IE39 | IE40 | IE65 | IE67 | IE68 | IE69 | IE70 | IE71 | IE77 | IE78 | IE91 | IE92 | IE93 | IE94 | IE95 | IE96 | IE97 | IE98 | IE107 | IE109 | IE110 | IE111 | IE120 | IE121 | IE122 | IE129 | IE138K | IE138O | IE145 | IE151 | IE182 | IE183 | IE185 | IE189 | IE190 | IE191 | IE198
+- Carrying amount immediately after initial recognition (example): IE11
+- Example 2B : Change in fulfilment cash flows of a group of onerous insurance contracts: IE24 | IE25 | IE26 | IE27 | IE28
+- Cash Flows and Closing Balance (Table): IE37 | IE41 | IE184
+- Separation of reserves: IE48
+- Separating claims processing components: IE49
+- Separation of asset management components: IE50
+- Separating claims processing services: IE53 | IE54 | IE55
+- Insurance Contract (Asset)/Liability at Initial Recognition: IE66 | IE108 | IE128
+- Untitled: IE112 | IE172
+- Example 12A : Group of insurance contracts issued that is not onerous: IE137
+- Example 12B : Group of insurance contracts issued that is onerous: IE138
+- Illustrative examples and implementation guidance: IE138C | IE138D | IE138E | IE138F | IE138G | IE138H | IE138I | IE138L | IE138M | IE138N
+- Example 15A : Effective yield approach: IE159 | IE160 | IE161 | IE162 | IE163 | IE164
+- Example 15B : Projected crediting rate approach: IE165 | IE166 | IE167 | IE168 | IE169 | IE170 | IE171
+- Fulfilment Cash Flows at Transition Date (C17(b)); Adjustments: IE199
+- Effective date: C1 | 한C2.1 | C2A
+- Transition requirements: C3 | C4 | C5 | C12 | C13 | C14 | C15 | C16 | C19 | C30 | C31 | C32 | C33 | C5A | C5B
+- Modified retrospective approach: C6 | C7 | C8
+- Assessment at inception or initial recognition: C9 | C10 | C9A
+- Determining the contractual service margin or loss component for a group of insurance contracts without direct participation features: C11 | C14A | C14B | C14C | C14D | C16A | C16B | C16C
+- Determining the contractual service margin or loss component for a group of insurance contracts with direct participation features: C17 | C17A
+- Fair value method: C20 | C21 | C22 | C23 | C24 | C20A | C20B | C22A
+- Comparative information: C25 | C26 | C27 | C28
+- Initial application of IFRS 17 and IFRS 9 at the same time…: C28A | C28B | C28C | C28D | C28E
+- Redesignation of financial assets: C29 | C33A
+- Replacement of other Standards: C34
+- Effective date and transition: C2
+
+## 2032 SIC-32 Intangible Assets—Web Site Costs
+- Application: 한1.1
+- Website Development and Operating Stages: 1 | 2 | 3
+- Accounting Issue and Scope Exclusions: 4 | 5 | 6
+- Recognition Criteria for a Website as an Intangible Asset: 7 | 8
+- Accounting for Expenditure by Stage of Activity: 9
+- Subsequent Measurement and Useful Life: 10
+- Effective date: 한10.1
+
+## 2101 IFRIC 1 Changes in Existing Decommissioning, Restoration and Similar Liabilities
+- Background: 1
+- Scope: 한2.1 | 2
+- Accounting Issue : Causes of Measurement Change: 3
+- Consensus : Overview of Accounting: 4
+- Cost Model : Accounting for Changes in the Liability: 5
+- Revaluation Model : Accounting for Changes in the Liability: 6
+- Depreciation of the Adjusted Amount and Treatment after End of Useful Life: 7
+- Treatment of Unwinding of the Discount: 8
+- Effective date: 한9A.1
+- Consequential Amendments to IFRS 16: 9B
+- Common matters: IE1
+- Example 1 : Cost model: IE2 | IE3 | IE4 | IE5
+- Example 2 : Revaluation model: IE6 | IE7 | IE8 | IE9 | IE10 | IE11 | IE12
+- Example 3 : Transitional provisions: IE13 | IE14 | IE15 | IE16 | IE17 | IE18
+
+## 2102 IFRIC 2 Members' Shares in Co-operative Entities and Similar Instruments
+- Background: 1 | 2
+- Scope: 한3.1 | 3
+- Accounting Issues: 4
+- General Principles of Classification: 5 | 6
+- Unconditional Right to Refuse Redemption: 7
+- Prohibitions on Redemption (Unconditional vs Conditional): 8
+- Absolute and Partial Unconditional Prohibitions and Reclassification: 9
+- Measurement of a Financial Liability to Be Redeemed: 10
+- Accounting for Interest, Dividends and Returns: 11
+- Conclusion: 12
+- Disclosure: 13
+- Effective date: 한14.1 | 16 | 17 | 19
+- Application of the conclusion: A1
+- Circumstances: A2 | A4 | A6 | A7 | A11 | A14 | A16 | A18
+- Classification: A3 | A5 | A12 | A13 | A15 | A17 | A19
+- Before the amendment of the articles of incorporation: A8 | A9
+- After the amendment of the articles of incorporation: A10
+
+## 2110 IFRIC 10 Interim Financial Reporting and Impairment
+- Background: 1
+- Purpose of the Interpretation: 2
+- Scope: 한3.1
+- Accounting Issue : Year-to-date Measurement: 3
+- Accounting Issue : Prohibition on Reversal of Goodwill Impairment Loss: 4
+- Accounting Issue: 7
+- Consensus : Prohibition on Reversal: 8
+- Prohibition on Extending the Consensus by Analogy: 9
+- Effective Date and Transition: 한10.1
+- Consequential Amendments to IFRS 9: 14
+
+## 2114 IFRIC 14 IAS 19—The Limit on a Defined Benefit Asset, Minimum Funding Requirements and their Interaction
+- Asset Ceiling and Background: 1
+- Meaning of Minimum Funding Requirement: 2
+- Onerous Obligation from a Minimum Funding Requirement: 3
+- Amendments for Prepayments (2009): 3A
+- Application: 한4.1
+- Scope: 4
+- Definition of Minimum Funding Requirement: 5
+- Accounting Issues: 6
+- Criteria for Determining Availability: 7
+- Realisability of Economic Benefits: 8
+- Determining Available Economic Benefits: 9
+- Disclosure of Estimation Uncertainty: 10
+- Unconditional Right to a Refund: 11
+- Non-recognition of Conditional Refund Rights: 12
+- Measuring the Economic Benefit from a Refund: 13
+- Measuring the Refund on Plan Wind-up: 14
+- Exclusion of Time Value of Money Adjustment: 15
+- Economic Benefit from Reduced Contributions (No Minimum Funding Requirement): 16
+- Assumptions for Determining Future Service Cost: 17
+- Separate Analysis of Minimum Funding Contributions: 18
+- Nature of Contributions to Cover a Shortfall: 19
+- Economic Benefit from Reduced Contributions (With Minimum Funding Requirement): 20
+- Assumptions for Estimating Future Minimum Funding Contributions: 21
+- Effect of Contributions in Excess of Future Service Cost: 22
+- Assessing Availability of Contributions to Cover a Shortfall: 23
+- Recognition of Liability from a Minimum Funding Requirement: 24
+- Effective Date of Prepayment Amendment: 27B
+- Consequential Amendments to IAS 19 (2011): 27C
+- Effective Date (Korea): 한27A.1
+- Transitional provisions: 29
+- Example 1 - Surplus under IAS 19 and payment...: IE1
+- Application of requirements: IE2 | IE4 | IE5 | IE6 | IE7 | IE12 | IE13 | IE14 | IE15 | IE16 | IE17 | IE18 | IE19 | IE20 | IE26 | IE27
+- Example 2 - Deficit under IAS 19 and minimum funding contributions payable…: IE3
+- Summary: IE8 | IE21
+- Example 3 - Minimum funding contributions payable are not fully refundable to the entity…: IE9 | IE10 | IE11
+- Example 4 - Minimum funding requirement exceeds expected future service cost…: IE22 | IE23 | IE24 | IE25
+
+## 2117 IFRIC 17 Distributions of Non-cash Assets to Owners
+- Background: 1 | 2
+- Application: 한3.1
+- Scope: 3 | 4 | 5 | 6 | 7 | 8 | IE1 | IE2 | IE3 | IE4
+- Accounting Issues: 9
+- Timing of Recognition of Dividends Payable: 10
+- Measurement of Dividends Payable: 11 | 12 | 13
+- Accounting for Difference on Settlement: 14
+- Presentation and Disclosure: 15 | 16 | 17
+- Effective date: 19 | 20 | 한18.1
+- Deleted: 18
+
+## 2119 IFRIC 19 Extinguishing Financial Liabilities with Equity Instruments
+- Background : Debt-for-Equity Swaps: 1
+- Scope: 한2.1
+- Scope : Issuer Accounting: 2
+- Transactions Excluded from Scope: 3
+- Accounting Issues: 4
+- Consensus : Consideration Paid and Derecognition of the Liability: 5
+- Initial Measurement of Equity Instruments : Fair Value Principle: 6
+- Measurement of Equity Instruments : Fair Value of Liability Extinguished (Fallback): 7
+- Partial Extinguishment : Allocation of Consideration: 8
+- Recognition of Difference in Profit or Loss and Timing: 9
+- Partial Extinguishment : Assessing Substantial Modification of Remaining Liability: 10
+- Presentation and Disclosure: 11
+- Effective Date and Transition (Korea): 한12.1
+- Transition : Extent of Retrospective Application: 13
+- Effective date and transition: 12 | 한12.2 | 15 | 17
+
+## 2121 IFRIC 21 Levies
+- Background: 1
+- Scope: 한2.1 | 2 | 3
+- Definition of a Levy and Exclusions: 4 | 5 | 6
+- Accounting Issues: 7
+- Obligating Event : Activity That Triggers Payment of the Levy: 8
+- Economic Compulsion, Going Concern Assumption and Obligation: 9 | 10
+- Progressive Recognition: 11
+- Minimum Threshold Levies: 12
+- Recognition in Interim Financial Reports: 13
+- Prepayment of Levies: 14
+- Appendix A : Effective Date and Transition: A1~A2
+- Examples applying IFRIC 21: IE1
+
+## 2122 IFRIC 22 Foreign Currency Transactions and Advance Consideration
+- Background : Transaction Date and Exchange Rate: 1
+- Recognition of Non-monetary Items on Advance Payment or Receipt: 2
+- Raising the Accounting Issue: 3
+- Scope: 한4.1 | 4
+- Scope Exclusions: 5 | 6
+- Accounting Issues: 7
+- Consensus : Determining the Transaction Date: 8
+- Multiple Advance Payments or Receipts: 9
+- Appendix A : Effective Date and Transition: A1~A3
+- Accounting Standards Committee resolution on issuance and amendment of IFRIC 22: IE1
+- Example 1 : One-time advance payment for the purchase of a single item of property, plant and equipment: IE2 | IE3 | IE4
+- Example 2 : Multiple payments for revenue recognised at a single point in time: IE5 | IE6 | IE7 | IE8 | IE9 | IE10
+- Example 3 : Multiple payments for services received over time: IE11 | IE12 | IE13 | IE14 | IE15
+- Example 4 : Multiple payments for revenue recognised at multiple points in time: IE16 | IE17 | IE18 | IE19
+
+## F_concept Conceptual Framework for Financial Reporting
+- Objective of General Purpose Financial Reporting: 1.2~1.4
+- Primary Users and Limitations of Reporting: 1.5~1.11
+- Economic Resources, Claims and Changes in Them: 1.12~1.21
+- Fundamental Qualitative Characteristics : Relevance and Materiality: 2.5~2.11
+- Faithful Representation and Prudence: 2.12~2.19
+- Applying the Fundamental Qualitative Characteristics: 2.20~2.22
+- Enhancing Qualitative Characteristics: 2.23~2.38
+- Cost Constraint: 2.39~2.43
+- Objective and Scope of Financial Statements; Reporting Period: 3.2~3.7
+- Reporting Entity Perspective and Going Concern Assumption: 3.8~3.9
+- Reporting Entity; Consolidated, Unconsolidated and Combined Financial Statements: 3.10~3.18
+- Definition of an Asset: 4.3~4.5
+- Asset : Right: 4.6~4.13
+- Potential to Produce Economic Benefits: 4.14~4.18
+- Asset : Control: 4.19~4.25
+- Definition of a Liability: 4.26~4.27
+- Liability : Obligation: 4.28~4.35
+- Transfer of an Economic Resource: 4.36~4.41
+- Present Obligation as a Result of Past Events: 4.42~4.47
+- Unit of Account: 4.48~4.55
+- Executory Contracts: 4.56~4.58
+- Substance of Contractual Rights and Obligations: 4.59~4.62
+- Definition of Equity: 4.63~4.67
+- Definitions of Income and Expenses: 4.68~4.72
+- Recognition Process: 5.1~5.5
+- Recognition criteria: 5.6~5.11
+- Recognition : Relevance (Existence Uncertainty, Low Probability): 5.12~5.17
+- Recognition : Faithful Representation and Measurement Uncertainty: 5.18~5.23
+- Derecognition: 5.26~5.33
+- Measurement : Historical Cost: 6.4~6.9
+- Measurement : Current Value and Fair Value: 6.10~6.16
+- Measurement : Value in Use, Fulfilment Value and Current Cost: 6.17~6.22
+- Factors in Selecting a Measurement Basis: 6.43~6.62
+- Measurement : Enhancing Characteristics, Cost Constraint and Comparison of Bases: 6.63~6.76
+- Specific Factors Relating to Initial Measurement: 6.77~6.82
+- More Than One Measurement Basis and Measurement of Equity: 6.83~6.90
+- Cash-flow-based Measurement Techniques: 6.91~6.95
+- Presentation and Disclosure : Objectives, Principles and Classification: 7.1~7.8
+- Classification of Assets, Liabilities and Equity; Offsetting: 7.9~7.13
+- Classification of Income and Expenses; Profit or Loss and OCI: 7.14~7.19
+- Aggregation: 7.20~7.22
+- Concepts of Capital and Capital Maintenance: 8.1~8.10
+
+## F_materiality IFRS Practice Statement 2 Making Materiality Judgements
+- Objective: 1 | 2
+- Scope: 3 | 4
+- Definition of Material: 5 | 6 | 7
+- Pervasiveness of Materiality Judgements (Recognition, Measurement, Presentation, Disclosure): 8 | 9 | 10
+- Materiality Judgements and Reassessment: 11 | 12
+- Primary Users: 13 | 14 | 15
+- Primary Users' Decisions and Information Needs: 16 | 17 | 18 | 19 | 20
+- Meeting Primary Users' Information Needs: 21 | 22 | 23
+- Effect of Publicly Available Information: 24 | 25 | 26
+- Interaction with Local Laws and Regulations: 27 | 28
+- Overview of the Materiality Process: 29 | 30 | 31 | 32
+- Four Steps of the Materiality Process: 33 | 34
+- Step 1 - Identify: 35 | 36 | 37 | 38 | 39
+- Step 2 - Assess: 40 | 41 | 42 | 43
+- Quantitative Factors: 44 | 45
+- Qualitative Factors (Entity-Specific and External): 46 | 47 | 48 | 49 | 50 | 51
+- Interaction of Quantitative and Qualitative Factors: 52 | 53 | 54 | 55
+- Step 3 - Organise: 56 | 57 | 58 | 59
+- Step 4 - Review: 60 | 61 | 62 | 63 | 64 | 65
+- Prior Period Information: 66 | 67 | 68 | 69 | 70 | 71
+- Errors: 72 | 73 | 74 | 75 | 76
+- Cumulative Errors: 77 | 78 | 79 | 80
+- Information about Covenants (Loan Covenants): 81 | 82 | 83
+- Materiality Judgements in Interim Reporting: 84 | 85 | 86 | 87
+- Information about estimation uncertainty in interim reporting: 88
+- Information about Accounting Policies: 88G | 88F | 88E | 88D | 88C | 88B | 88A
+- Effective date: 89
+- References to the Conceptual Framework and Standards (Definition of Material, etc.): 부록
+
+## F_mgmt IFRS Practice Statement 1 Management Commentary
+- Purpose of the Practice Statement: 1
+- Limited Scope of Application: 2
+- Entities to which the standard applies: 3
+- Matters Not Prescribed: 4
+- Identification of Related Financial Statements: 5
+- Distinguishing from Other Information: 6
+- Explanation of Extent of Compliance: 7
+- Users of the Management Commentary: 8
+- Objective of the Conceptual Framework and Integrated Information: 9
+- Complementing the Financial Statements: 10
+- Trends, Factors, and Past, Present and Future: 11
+- Fundamental Principles: 12
+- Information to Include: 13
+- Information to Assess Performance and Activities: 14
+- Management's Perspective: 15
+- Supplementing and Complementing the Financial Statements: 16
+- Nature of Forward-Looking Information: 17
+- Requirements for Including Forward-Looking Information: 18
+- Explaining Actual Results against Prior Period Forecasts: 19
+- Qualitative Characteristics: 20
+- Materiality: 21
+- Presentation - Clear and Concise: 22
+- Presentation - Focus on Material Information: 23
+- Overview of Components: 24
+- Interconnection of Components: 25
+- Nature of the Business: 26
+- Objectives and Strategies: 27
+- Changes in Objectives and Strategies: 28
+- Overview of Resources, Risks and Relationships: 29
+- Resources: 30
+- Risks - Exposures and Management Strategies: 31
+- Risks - Principal Strategic, Operational and Financial Risks: 32
+- Relationships: 33
+- Overview of Results and Prospects: 34
+- Results: 35
+- Prospects: 36
+- Performance Measures and Indicators - Disclosure: 37
+- Performance Measures and Indicators - Relevance: 38
+- Performance Measures and Indicators - Consistency and Changes: 39
+- Adjusted Information and Non-IFRS Measures: 40
+- Effective date: 41

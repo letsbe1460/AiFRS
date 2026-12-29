@@ -1,0 +1,9 @@
+{
+  "name": "aifrs-review",
+  "version": "0.1.55",
+  "description": "K-IFRS accounting treatment review for contracts and internal documents, with paragraph references and an HTML workpaper.",
+  "author": {
+    "name": "Jiho Kim"
+  },
+  "license": "CC-BY-NC-4.0"
+}

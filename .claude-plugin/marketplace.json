@@ -1,0 +1,13 @@
+{
+  "name": "aifrs",
+  "owner": {
+    "name": "Jiho Kim"
+  },
+  "plugins": [
+    {
+      "name": "aifrs-review",
+      "source": "./",
+      "description": "K-IFRS accounting treatment review for contracts and internal documents, with paragraph references and an HTML workpaper."
+    }
+  ]
+}
