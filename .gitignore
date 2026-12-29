@@ -1,0 +1,14 @@
+# 검토 결과와 검토한 문서는 올리지 않는다
+*.html
+*.drawio
+*.docx
+*.pdf
+*.xlsx
+*.hwp
+*.hwpx
+*.png
+*.jpg
+doc.txt
+answer.json
+!skills/**/examples/doc.txt
+!skills/**/examples/answer.json
