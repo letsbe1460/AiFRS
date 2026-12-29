@@ -1,14 +1,20 @@
-# 검토 결과와 검토한 문서는 올리지 않는다
-*.html
-*.drawio
-*.docx
-*.pdf
-*.xlsx
-*.hwp
-*.hwpx
-*.png
-*.jpg
-doc.txt
-answer.json
-!skills/**/examples/doc.txt
-!skills/**/examples/answer.json
+# 정해 둔 소스 파일만 올린다. 검토조서와 검토한 문서는 올라가지 않는다
+*
+!*/
+!/.gitignore
+!/LICENSE.txt
+!/README.md
+!/README.en.md
+!/aifrs-review.zip
+!/aifrs-review-gemini.zip
+!/.claude-plugin/*.json
+!/skills/aifrs-review/*.md
+!/skills/aifrs-review/*LICENSE.txt
+!/skills/aifrs-review/references/*.md
+!/skills/aifrs-review/en/references/*.md
+!/skills/aifrs-review/en/GUIDE.md
+!/skills/aifrs-review/scripts/*.js
+!/skills/aifrs-review/examples/doc.txt
+!/skills/aifrs-review/examples/answer.json
+!/skills/aifrs-review/en/examples/doc.txt
+!/skills/aifrs-review/en/examples/answer.json
